@@ -1,0 +1,39 @@
+# Roadmap
+
+## Proposal Tahun Baru Budaya Garut
+- [x] Ganti hanya foto latar slide terakhir dengan foto penari yang dikirim
+- [x] Sederhanakan kontak penutup agar tidak berulang
+- [x] Rapikan bentuk tombol Hubungi Kami agar profesional
+- [x] Ganti tulisan Proposal menjadi Konsep pada halaman Tahun Baru
+- [x] Perhalus penutup sebagai penawaran penampilan dan konsep untuk klien
+- [x] Hapus slide Dokumentasi & Atribusi, pertahankan publikasi dalam paket
+- [x] Hapus slide Kesepakatan Kreatif
+- [x] Hapus slide Proses Kreatif
+- [x] Hapus slide Alur Kolaborasi
+- [x] Hapus slide Bahan Diskusi dan sesuaikan bahasa proposal untuk klien
+- [x] Tampilkan nomor WhatsApp Saduli 082128028676 dan perbarui tautan kontak
+- [x] Ganti Bali menjadi Tari Kecak dan sesuaikan keterangan Kecak, Rama Sinta, serta Jaipong Kreasi
+- [x] Ganti nama tarian Jawa Barat menjadi Tari Jaipong Kreasi dan verifikasi proposal
+- [x] Ganti nama tarian Jawa Tengah menjadi Tari Rama Sinta, lagu tetap Lestari
+- [x] Ganti lagu Jawa Barat menjadi Manuk Dadali dan cek langsung di proposal
+- [x] Busana Tari Gambyong (Jawa Tengah) diganti mengikuti foto contoh
+- [x] Busana Tari Sajojo (Papua) diganti mengikuti foto contoh
+- [x] Busana Tari Pendet (Bali) diganti mengikuti foto contoh
+- [x] Busana Tari Jaipong (Jawa Barat) diganti mengikuti foto contoh
+- [x] Busana Tari Piring (Sumatera Barat) diganti mengikuti foto contoh
+- [x] Latar slide diganti dari motif emas/batik menjadi hijau tirai
+- [x] Latar ornamen lama di slide Konsep Panggung & Dokumentasi dihapus
+- [x] Foto sampul asli dari pengguna terpasang
+- [ ] Ganti 5 foto busana dengan foto asli pengguna bila dikirim (saat ini hasil AI dengan baju mengikuti contoh)
+
+## Nempo Team
+- [x] Kata sandi tim diganti
+- [x] Tombol unduh backup semua data frontend & backend
+- [ ] Pulihkan konten bawaan situs yang hilang setelah remix (Tour & Travel, daftar harga tim, arsip media)
+
+## Lain-lain
+- [ ] Publikasikan aplikasi
+- [x] Tombol preview layar penuh di proposal Tahun Baru
+- [x] Nomor WA proposal Tahun Baru = Saduli 082128028676
+- [x] PDF konsep Tahun Baru: pakai versi kualitas penuh (sekitar 18 MB)
+- [x] Kata sandi Nempo Team ditanam di proyek agar tetap sama setelah remix
