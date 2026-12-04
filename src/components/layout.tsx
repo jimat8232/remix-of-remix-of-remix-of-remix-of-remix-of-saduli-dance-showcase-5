@@ -472,10 +472,10 @@ export function Layout({ children, hideBottomNav, minimalChrome }: { children: R
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
            <div className={`flex items-center justify-between gap-3 ${isAppFrame ? "h-12 sm:h-16" : "h-16"}`}>
             {/* Logo */}
-            <Link href="/" aria-label="NEMPO" className="flex items-center gap-2.5 shrink-0 group">
+            <Link href="/" aria-label="Nempo.id" className="flex items-center gap-2.5 shrink-0 group">
               <img
                 src={`${import.meta.env.BASE_URL}Assets/Logo/nempo-new.webp`}
-                alt="NEMPO"
+                alt="Nempo.id"
                 style={{ height: isAppFrame ? 28 : 36, width: isAppFrame ? 28 : 36, objectFit: "contain", filter: "brightness(0) invert(1)", flexShrink: 0 }}
               />
               <div className="flex" style={{ flexDirection: "column", lineHeight: 1 }}>
@@ -487,7 +487,7 @@ export function Layout({ children, hideBottomNav, minimalChrome }: { children: R
                   lineHeight: 1.1,
                   whiteSpace: "nowrap",
                 }}>
-                  NEMPO GARUT
+                  Nempo.id
                 </span>
                 <span style={{
                   fontFamily: "'Plus Jakarta Sans','Inter',sans-serif",
@@ -729,10 +729,10 @@ export function Layout({ children, hideBottomNav, minimalChrome }: { children: R
           <div className="grid grid-cols-1 gap-8 mb-8 md:mb-10 md:grid-cols-[minmax(0,1.05fr)_minmax(320px,0.95fr)] md:items-stretch md:gap-12">
             <div className="md:col-span-1">
               <div className="flex items-center gap-2.5 mb-4">
-                <img src="/Assets/Logo/nempo-new.webp" alt="Nempo Garut" className="h-10 w-10 object-contain" style={{ filter: "brightness(0) invert(1)" }} />
+                <img src="/Assets/Logo/nempo-new.webp" alt="Nempo.id" className="h-10 w-10 object-contain" style={{ filter: "brightness(0) invert(1)" }} />
                 <div className="flex flex-col leading-none gap-[1px]">
                   <span className="font-black text-[17px]" style={{ fontFamily: "'Plus Jakarta Sans', 'Inter', sans-serif", color: "#ffffff", letterSpacing: "-0.03em", lineHeight: 1.2 }}>
-                    Nempo Garut
+                    Nempo.id
                   </span>
                   <span className="font-bold text-[9.5px] tracking-[0.22em] uppercase" style={{ fontFamily: "'Plus Jakarta Sans', 'Inter', sans-serif", color: "rgba(255,255,255,0.7)" }}>
                     ORGANIZER

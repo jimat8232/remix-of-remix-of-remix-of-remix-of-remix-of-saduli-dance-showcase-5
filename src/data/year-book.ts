@@ -29,7 +29,7 @@ import fotoKepsek from "@/assets/yearbook/kepala-sekolah.webp";
 
 export const yearBookMeta = {
   angkatan: "2026",
-  sekolah: "SMA Nempo Garut",
+  sekolah: "SMA Nempo.id",
   julukanAngkatan: "Sejuta Cerita",
   tahunMasuk: 2023,
   tahunLulus: 2026,

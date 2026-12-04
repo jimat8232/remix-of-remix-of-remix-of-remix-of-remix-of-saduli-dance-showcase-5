@@ -32,7 +32,7 @@ export const PASANGGIRI = {
   tanggal: lomba.tanggal ?? BELUM_DIUMUMKAN,
   acaraPuncak: lomba.acaraPuncak ?? BELUM_DIUMUMKAN,
   lokasi: lomba.lokasi ?? BELUM_DIUMUMKAN,
-  halaman: "nempogarut.com/lomba",
+  halaman: "nempo.id/lomba",
   biayaNormal: rupiah(lomba.biayaPendaftaran),
   kuotaPerKategori: lomba.kuotaPerKategori,
   totalKuota: totalKuota(lomba),
@@ -62,7 +62,7 @@ export const PASANGGIRI = {
     { label: "Foto terbaik (unggah)", ket: `Disarankan memakai atribut tari · JPG, PNG, WebP · maks ${FOTO_MAX_BYTES / MB} MB` },
   ],
   alur: [
-    "Isi formulir di nempogarut.com/lomba",
+    "Isi formulir di nempo.id/lomba",
     "Dapat kode pendaftaran (PJ-0001)",
     "Bayar via WhatsApp resmi Nempo sesuai gelombang",
     "Peserta tercatat setelah pembayaran dikonfirmasi",

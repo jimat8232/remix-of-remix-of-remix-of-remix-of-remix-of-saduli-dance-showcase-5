@@ -41,7 +41,7 @@ export function portfolioToHistory(items: EventPortfolioItem[], today: string): 
       ...(item.endDate ? { dateEnd: item.endDate } : {}),
       location: item.location,
       image: item.thumb,
-      organizer: "Nempo Garut",
+      organizer: "Nempo.id",
       visitors: null,
       ...(item.link ? { externalUrl: item.link } : {}),
     }));

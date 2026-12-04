@@ -1,6 +1,6 @@
 {
-  "name": "Nempo Garut",
-  "short_name": "Nempo",
+  "name": "Nempo.id",
+  "short_name": "Nempo.id",
   "description": "Bikin bareng Nempo: wedding & event organizer, undangan digital, kelola sosmed, website, desain, talent, dan sistem usaha di Garut.",
   "start_url": "/",
   "display": "standalone",
@@ -43,7 +43,7 @@
       "type": "image/jpeg",
       "sizes": "1200x630",
       "form_factor": "wide",
-      "label": "Nempo Garut — Beranda"
+      "label": "Nempo.id — Beranda"
     }
   ],
   "shortcuts": [

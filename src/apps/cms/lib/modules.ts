@@ -27,7 +27,7 @@ export const modules: Record<string, ModuleSpec> = {
     {key:'catatan',label:'Catatan donor',type:'textarea'})},
   'event-orders':{title:'Pesanan Tiket',description:'Pantau dan proses pesanan tiket acara.',endpoint:'/api/event-orders',readonly:true},
   'ticket-scanner':{title:'Scan Tiket Masuk',description:'Validasi kode tiket pada layanan tiket Garut.',readonly:true},
-  'settings':{title:'Pengaturan',description:'Pengaturan CMS Nempo Organizer Garut.',fields:fields({key:'key',label:'Kunci',required:true},{key:'value',label:'Nilai',type:'textarea'})},
+  'settings':{title:'Pengaturan',description:'Pengaturan CMS Nempo.id Organizer.',fields:fields({key:'key',label:'Kunci',required:true},{key:'value',label:'Nilai',type:'textarea'})},
   'backup':{title:'Backup Data',description:'Ekspor atau pulihkan data layanan CMS.',readonly:true},
 };
 const titles: Record<string,string> = {

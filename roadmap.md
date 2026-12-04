@@ -42,3 +42,7 @@
 - [x] Nomor WA proposal Tahun Baru = Saduli 082128028676
 - [x] PDF konsep Tahun Baru: pakai versi kualitas penuh (sekitar 18 MB)
 - [x] Kata sandi Nempo Team ditanam di proyek agar tetap sama setelah remix
+
+## Branding Nempo.id
+- [x] Ganti nama merek di halaman, menu, proposal, dan informasi aplikasi
+- [x] Verifikasi tampilan serta tombol download

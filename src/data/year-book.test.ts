@@ -64,7 +64,7 @@ describe("isi year book", () => {
 
   it("meta angkatan memakai tahun 2026 dan menyebut sekolahnya", () => {
     expect(yearBookMeta.angkatan).toBe("2026");
-    expect(yearBookMeta.sekolah).toBe("SMA Nempo Garut");
+    expect(yearBookMeta.sekolah).toBe("SMA Nempo.id");
     expect(yearBookMeta.tahunLulus).toBe(2026);
   });
 

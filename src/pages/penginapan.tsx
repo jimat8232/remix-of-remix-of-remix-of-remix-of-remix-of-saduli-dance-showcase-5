@@ -19,7 +19,7 @@ export default function PenginapanPage() {
         <img src={landscapeUrl} alt="Pegunungan dan kebun teh di Garut" className="absolute inset-0 -z-20 h-full w-full object-cover" fetchPriority="high" />
         <div className="absolute inset-0 -z-10 bg-brand-navy/60" />
         <div className="mx-auto w-full max-w-5xl px-5 py-10 text-primary-foreground sm:py-14">
-          <p className="mb-3 text-sm font-semibold">Nempo Garut</p>
+          <p className="mb-3 text-sm font-semibold">Nempo.id</p>
           <h1 className="text-4xl font-bold sm:text-5xl">Penginapan</h1>
           <p className="mt-4 max-w-lg text-base leading-relaxed">Tempat singgah untuk cerita berikutnya. Konsultasikan kebutuhan hotel, villa, atau homestay di Garut bersama Nempo.</p>
         </div>

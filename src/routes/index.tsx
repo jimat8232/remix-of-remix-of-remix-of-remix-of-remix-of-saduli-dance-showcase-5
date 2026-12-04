@@ -4,13 +4,13 @@ import { NempoShell } from "@/components/nempo-shell";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Nempo Garut — Event Organizer, Wedding & Layanan Kreatif" },
+      { title: "Nempo.id — Event Organizer, Wedding & Layanan Kreatif" },
       {
         name: "description",
         content:
           "Bikin bareng Nempo: wedding & event organizer, undangan digital, kelola sosmed, website, desain, talent, dan sistem usaha. Ayo bikin acara bareng kita!",
       },
-      { property: "og:title", content: "Nempo Garut — Event Organizer, Wedding & Layanan Kreatif" },
+      { property: "og:title", content: "Nempo.id — Event Organizer, Wedding & Layanan Kreatif" },
       {
         property: "og:description",
         content:

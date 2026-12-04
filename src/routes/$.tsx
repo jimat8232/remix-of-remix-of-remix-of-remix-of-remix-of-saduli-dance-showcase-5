@@ -6,17 +6,17 @@ import { NempoShell } from "@/components/nempo-shell";
 export const Route = createFileRoute("/$")({
   head: () => ({
     meta: [
-      { title: "Nempo Garut — Organizer & Platform Kreatif Jawa Barat" },
+      { title: "Nempo.id — Organizer & Platform Kreatif Jawa Barat" },
       {
         name: "description",
         content:
-          "Halaman Nempo Garut: layanan acara, wedding, undangan digital, sosmed, website, desain, talent, dan sistem usaha di Garut.",
+          "Halaman Nempo.id: layanan acara, wedding, undangan digital, sosmed, website, desain, talent, dan sistem usaha di Garut.",
       },
-      { property: "og:title", content: "Nempo Garut — Organizer & Platform Kreatif Jawa Barat" },
+      { property: "og:title", content: "Nempo.id — Organizer & Platform Kreatif Jawa Barat" },
       {
         property: "og:description",
         content:
-          "Event, wedding, dan layanan kreatif bareng Nempo Garut.",
+          "Event, wedding, dan layanan kreatif bareng Nempo.id.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

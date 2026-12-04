@@ -606,7 +606,7 @@ export default function Home() {
     <Layout>
       <SEO
           title="Event, Wedding & Jasa Kreatif Garut"
-          description="NEMPO Organizer Garut — event organizer, wedding organizer, sosmed management, undangan digital, web development, dan design creative untuk acara dan bisnismu."
+          description="Nempo.id Organizer — event organizer, wedding organizer, sosmed management, undangan digital, web development, dan design creative untuk acara dan bisnismu."
           keywords="event organizer garut, wedding organizer garut, sosmed management, undangan digital, web development, design creative"
         path="/"
       />

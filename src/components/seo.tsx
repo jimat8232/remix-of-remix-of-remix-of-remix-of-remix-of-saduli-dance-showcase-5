@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 
-const SITE_NAME = "Nempo Organizer";
-const DEFAULT_OG_SITE_NAME = "Nempo Garut";
+const SITE_NAME = "Nempo.id";
+const DEFAULT_OG_SITE_NAME = "Nempo.id";
 const DEFAULT_THEME_COLOR = "#0A4EBD";
 const BASE_URL = "https://nempo.id";
 const DEFAULT_OG_IMAGE = `${BASE_URL}/opengraph.jpg`;
@@ -21,7 +21,7 @@ interface SEOProps {
 
 export function SEO({
   title,
-  description = "Nempo Organizer Garut — event organizer, wedding organizer, undangan digital, desain, sosmed, talent, dan produk custom.",
+  description = "Nempo.id Organizer — event organizer, wedding organizer, undangan digital, desain, sosmed, talent, dan produk custom.",
   keywords,
   image,
   path = "/",

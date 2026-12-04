@@ -137,7 +137,7 @@ export default function SplashScreen({ onDone }: Props) {
           >
             <img
               src={LOGO_SRC}
-              alt="Nempo Garut Organizer"
+              alt="Nempo.id Organizer"
               fetchPriority="high"
               decoding="sync"
               style={{
@@ -158,7 +158,7 @@ export default function SplashScreen({ onDone }: Props) {
               fontWeight: 900, fontSize: "var(--spl-judul)", color: "white",
               letterSpacing: "-0.04em", lineHeight: 1,
               textShadow: "0 2px 20px rgba(0,0,0,0.3)",
-            }}>Nempo Garut</div>
+            }}>Nempo.id</div>
             <div style={{
               fontFamily: "'Plus Jakarta Sans','Inter',sans-serif",
               fontWeight: 800, fontSize: "clamp(10px, 1.7dvh, 13px)", color: "rgba(255,255,255,0.75)",

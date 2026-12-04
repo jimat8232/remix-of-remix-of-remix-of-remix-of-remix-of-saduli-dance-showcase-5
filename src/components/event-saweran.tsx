@@ -16,17 +16,17 @@ export function EventSaweran() {
           <p className="font-bold text-sm mt-1">NEMPO GARUT</p>
         </div>
         <p className="text-xs leading-relaxed text-muted-foreground mt-4">Pastikan nama penerima NEMPO GARUT sebelum membayar. Pembayaran dilakukan di aplikasi bank atau dompet digital; halaman ini tidak memverifikasi pembayaran otomatis.</p>
-        <Button asChild className="mt-5"><a href={qris} download="QRIS-NEMPO-GARUT.jpeg"><Download />Unduh QRIS</a></Button>
+        <Button asChild className="mt-5"><a href={qris} download="QRIS-Nempo.id.jpeg"><Download />Unduh QRIS</a></Button>
       </div>
       <Dialog>
         <div className="w-full max-w-[260px] sm:max-w-[220px] mx-auto">
-          <img src={qris} alt="QRIS saweran NEMPO GARUT" width={724} height={1021} loading="lazy" className="block w-full h-auto rounded-lg border border-border" />
+          <img src={qris} alt="QRIS saweran Nempo.id" width={724} height={1021} loading="lazy" className="block w-full h-auto rounded-lg border border-border" />
           <DialogTrigger asChild><Button variant="outline" className="w-full mt-3"><Maximize2 />Perbesar QRIS</Button></DialogTrigger>
         </div>
         <DialogContent className="event-saweran bg-card text-foreground w-[calc(100%-2rem)] max-w-md max-h-[90dvh] overflow-y-auto">
-          <DialogHeader><DialogTitle>QRIS NEMPO GARUT</DialogTitle><DialogDescription>Saweran MusiComedy Night</DialogDescription></DialogHeader>
-          <img src={qris} alt="QRIS saweran NEMPO GARUT diperbesar" width={724} height={1021} className="block w-full max-h-[60dvh] object-contain" />
-          <Button asChild><a href={qris} download="QRIS-NEMPO-GARUT.jpeg"><Download />Unduh QRIS</a></Button>
+          <DialogHeader><DialogTitle>QRIS Nempo.id</DialogTitle><DialogDescription>Saweran MusiComedy Night</DialogDescription></DialogHeader>
+          <img src={qris} alt="QRIS saweran Nempo.id diperbesar" width={724} height={1021} className="block w-full max-h-[60dvh] object-contain" />
+          <Button asChild><a href={qris} download="QRIS-Nempo.id.jpeg"><Download />Unduh QRIS</a></Button>
         </DialogContent>
       </Dialog>
     </div>

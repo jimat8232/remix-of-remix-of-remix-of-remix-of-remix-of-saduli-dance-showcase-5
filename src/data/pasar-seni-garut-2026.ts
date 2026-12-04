@@ -106,7 +106,7 @@ export function berkasKalender(): string {
   const baris = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
-    "PRODID:-//Nempo Garut//Pasar Seni Garut 2026//ID",
+    "PRODID:-//Nempo.id//Pasar Seni Garut 2026//ID",
     "CALSCALE:GREGORIAN",
     "METHOD:PUBLISH",
     "BEGIN:VEVENT",

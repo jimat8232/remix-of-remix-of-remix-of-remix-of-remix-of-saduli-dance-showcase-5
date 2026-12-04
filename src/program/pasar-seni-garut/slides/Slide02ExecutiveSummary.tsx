@@ -285,7 +285,7 @@ export default function Slide02ExecutiveSummary() {
             color: 'rgba(212,160,23,0.6)', fontSize: '0.78cqw',
             letterSpacing: '0.15em', marginTop: '1cqh',
           }}>
-            — NEMPO GARUT
+            — Nempo.id
           </p>
         </div>
       </div>

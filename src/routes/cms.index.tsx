@@ -8,9 +8,9 @@ export const Route = createFileRoute("/cms/")({
   head: () => ({
     meta: [
       { title: "Nempo CMS" },
-      { name: "description", content: "Nempo CMS — bagian dari Nempo Organizer Garut." },
+      { name: "description", content: "Nempo CMS — bagian dari Nempo.id Organizer." },
       { property: "og:title", content: "Nempo CMS" },
-      { property: "og:description", content: "Nempo CMS — bagian dari Nempo Organizer Garut." },
+      { property: "og:description", content: "Nempo CMS — bagian dari Nempo.id Organizer." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
