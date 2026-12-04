@@ -48,6 +48,7 @@ import { Route as RaksaBumiProgramIdRouteImport } from './routes/raksa-bumi_.$pr
 import { Route as RaksaBumiGabungRouteImport } from './routes/raksa-bumi_.gabung'
 import { Route as RaksaBumiJadwalRouteImport } from './routes/raksa-bumi_.jadwal'
 import { Route as RaksaBumiJualSampahRouteImport } from './routes/raksa-bumi_.jual-sampah'
+import { Route as RaksaBumiMasukRouteImport } from './routes/raksa-bumi_.masuk'
 import { Route as RaksaBumiPahlawanBumiRouteImport } from './routes/raksa-bumi_.pahlawan-bumi'
 import { Route as RaksaBumiPetaRouteImport } from './routes/raksa-bumi_.peta'
 import { Route as RaksaBumiProdukRouteImport } from './routes/raksa-bumi_.produk'
@@ -275,6 +276,11 @@ const RaksaBumiJualSampahRoute = RaksaBumiJualSampahRouteImport.update({
   path: '/raksa-bumi/jual-sampah',
   getParentRoute: () => rootRouteImport,
 } as any)
+const RaksaBumiMasukRoute = RaksaBumiMasukRouteImport.update({
+  id: '/raksa-bumi_/masuk',
+  path: '/raksa-bumi/masuk',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const RaksaBumiPahlawanBumiRoute = RaksaBumiPahlawanBumiRouteImport.update({
   id: '/raksa-bumi_/pahlawan-bumi',
   path: '/raksa-bumi/pahlawan-bumi',
@@ -478,6 +484,7 @@ export interface FileRoutesByFullPath {
   '/raksa-bumi/gabung': typeof RaksaBumiGabungRoute
   '/raksa-bumi/jadwal': typeof RaksaBumiJadwalRoute
   '/raksa-bumi/jual-sampah': typeof RaksaBumiJualSampahRoute
+  '/raksa-bumi/masuk': typeof RaksaBumiMasukRoute
   '/raksa-bumi/pahlawan-bumi': typeof RaksaBumiPahlawanBumiRoute
   '/raksa-bumi/peta': typeof RaksaBumiPetaRoute
   '/raksa-bumi/produk': typeof RaksaBumiProdukRoute
@@ -549,6 +556,7 @@ export interface FileRoutesByTo {
   '/raksa-bumi/gabung': typeof RaksaBumiGabungRoute
   '/raksa-bumi/jadwal': typeof RaksaBumiJadwalRoute
   '/raksa-bumi/jual-sampah': typeof RaksaBumiJualSampahRoute
+  '/raksa-bumi/masuk': typeof RaksaBumiMasukRoute
   '/raksa-bumi/pahlawan-bumi': typeof RaksaBumiPahlawanBumiRoute
   '/raksa-bumi/peta': typeof RaksaBumiPetaRoute
   '/raksa-bumi/produk': typeof RaksaBumiProdukRoute
@@ -621,6 +629,7 @@ export interface FileRoutesById {
   '/raksa-bumi_/gabung': typeof RaksaBumiGabungRoute
   '/raksa-bumi_/jadwal': typeof RaksaBumiJadwalRoute
   '/raksa-bumi_/jual-sampah': typeof RaksaBumiJualSampahRoute
+  '/raksa-bumi_/masuk': typeof RaksaBumiMasukRoute
   '/raksa-bumi_/pahlawan-bumi': typeof RaksaBumiPahlawanBumiRoute
   '/raksa-bumi_/peta': typeof RaksaBumiPetaRoute
   '/raksa-bumi_/produk': typeof RaksaBumiProdukRoute
@@ -694,6 +703,7 @@ export interface FileRouteTypes {
     | '/raksa-bumi/gabung'
     | '/raksa-bumi/jadwal'
     | '/raksa-bumi/jual-sampah'
+    | '/raksa-bumi/masuk'
     | '/raksa-bumi/pahlawan-bumi'
     | '/raksa-bumi/peta'
     | '/raksa-bumi/produk'
@@ -765,6 +775,7 @@ export interface FileRouteTypes {
     | '/raksa-bumi/gabung'
     | '/raksa-bumi/jadwal'
     | '/raksa-bumi/jual-sampah'
+    | '/raksa-bumi/masuk'
     | '/raksa-bumi/pahlawan-bumi'
     | '/raksa-bumi/peta'
     | '/raksa-bumi/produk'
@@ -836,6 +847,7 @@ export interface FileRouteTypes {
     | '/raksa-bumi_/gabung'
     | '/raksa-bumi_/jadwal'
     | '/raksa-bumi_/jual-sampah'
+    | '/raksa-bumi_/masuk'
     | '/raksa-bumi_/pahlawan-bumi'
     | '/raksa-bumi_/peta'
     | '/raksa-bumi_/produk'
@@ -906,6 +918,7 @@ export interface RootRouteChildren {
   RaksaBumiGabungRoute: typeof RaksaBumiGabungRoute
   RaksaBumiJadwalRoute: typeof RaksaBumiJadwalRoute
   RaksaBumiJualSampahRoute: typeof RaksaBumiJualSampahRoute
+  RaksaBumiMasukRoute: typeof RaksaBumiMasukRoute
   RaksaBumiPahlawanBumiRoute: typeof RaksaBumiPahlawanBumiRoute
   RaksaBumiPetaRoute: typeof RaksaBumiPetaRoute
   RaksaBumiProdukRoute: typeof RaksaBumiProdukRoute
@@ -1200,6 +1213,13 @@ declare module '@tanstack/react-router' {
       path: '/raksa-bumi/jual-sampah'
       fullPath: '/raksa-bumi/jual-sampah'
       preLoaderRoute: typeof RaksaBumiJualSampahRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/raksa-bumi_/masuk': {
+      id: '/raksa-bumi_/masuk'
+      path: '/raksa-bumi/masuk'
+      fullPath: '/raksa-bumi/masuk'
+      preLoaderRoute: typeof RaksaBumiMasukRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/raksa-bumi_/pahlawan-bumi': {
@@ -1528,6 +1548,7 @@ const rootRouteChildren: RootRouteChildren = {
   RaksaBumiGabungRoute: RaksaBumiGabungRoute,
   RaksaBumiJadwalRoute: RaksaBumiJadwalRoute,
   RaksaBumiJualSampahRoute: RaksaBumiJualSampahRoute,
+  RaksaBumiMasukRoute: RaksaBumiMasukRoute,
   RaksaBumiPahlawanBumiRoute: RaksaBumiPahlawanBumiRoute,
   RaksaBumiPetaRoute: RaksaBumiPetaRoute,
   RaksaBumiProdukRoute: RaksaBumiProdukRoute,

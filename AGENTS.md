@@ -32,3 +32,4 @@ use the editor.
 - The Tahun Baru proposal reads its dedicated contact and slide list from its browser-safe data module; why: visible phone numbers, booking links, and slide counts must stay consistent without changing other services' contacts.
 - The Nempo Team shared password is a constant in a server-only module, not a project secret; why: the owner wants every remix to open with the same password, and secrets do not carry over to a remix.
 - Migrated from github huiop62672/saduli-dance-showcase; schema lives in database/nempo-database.sql applied to Lovable Cloud; why: keep one schema source after migration.
+- Raksa Bumi leaf routes and its server functions verify the encrypted shared-password session; why: direct links and donation requests must not bypass the site gate, and password values stay in server-only secrets.

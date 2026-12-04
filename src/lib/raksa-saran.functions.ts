@@ -1,3 +1,4 @@
+import { wajibAksesRaksa } from "./raksa-gate.functions";
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import { validasiMintaSaran, type SaranSampah } from "@/data/raksa-saran-sampah";
@@ -10,4 +11,7 @@ export const saranDaurUlang = createServerFn({ method: "POST" })
     if (err) throw new Error(err);
     return v;
   })
-  .handler(async ({ data }): Promise<{ saran: SaranSampah | null; error: string | null }> => mintaSaranSampah(data));
+  .handler(async ({ data }): Promise<{ saran: SaranSampah | null; error: string | null }> => {
+    await wajibAksesRaksa();
+    return mintaSaranSampah(data);
+  });

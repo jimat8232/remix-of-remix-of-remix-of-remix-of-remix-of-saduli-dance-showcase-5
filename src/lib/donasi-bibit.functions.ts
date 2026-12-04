@@ -1,3 +1,4 @@
+import { wajibAksesRaksa } from "./raksa-gate.functions";
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import {
@@ -69,6 +70,7 @@ function jadiData(b: Baris): DonasiTersimpan {
 export const daftarkanDonasi = createServerFn({ method: "POST" })
   .inputValidator((input: unknown) => isian.parse(input))
   .handler(async ({ data }) => {
+    await wajibAksesRaksa();
     const cek = validasiDonasi(data);
     if (!cek.ok) return { ok: false as const, galat: cek.galat };
 
@@ -102,6 +104,7 @@ export const daftarkanDonasi = createServerFn({ method: "POST" })
 export const cekDonasi = createServerFn({ method: "GET" })
   .inputValidator((data: { kode: string }) => z.object({ kode: z.string().min(4).max(40) }).parse(data))
   .handler(async ({ data }) => {
+    await wajibAksesRaksa();
     const { createClient } = await import("@supabase/supabase-js");
     const url = process.env["SUPABASE_URL"];
     const key = process.env["SUPABASE_PUBLISHABLE_KEY"];
@@ -160,6 +163,7 @@ export const peringkatDonasi = createServerFn({ method: "GET" })
     z.object({ batas: z.number().int().min(1).max(50).optional() }).parse(data ?? {}),
   )
   .handler(async ({ data }) => {
+    await wajibAksesRaksa();
     const client = await klienPublik();
     if (!client) return { ok: false as const, galat: "Layanan belum tersedia." };
 

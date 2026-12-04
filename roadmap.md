@@ -1,5 +1,9 @@
 # Roadmap
 
+## Raksa Bumi
+- [x] Pasang kunci kata sandi Raksa Bumi termasuk Donasi Bibit dan uji akses
+- [x] Hapus bagian Relawan Raksa Bumi dari beranda Nempo
+
 ## Proposal Tahun Baru Budaya Garut
 - [x] Ganti hanya foto latar slide terakhir dengan foto penari yang dikirim
 - [x] Sederhanakan kontak penutup agar tidak berulang
