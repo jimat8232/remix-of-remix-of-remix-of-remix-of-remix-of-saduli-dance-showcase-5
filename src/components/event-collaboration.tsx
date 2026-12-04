@@ -3,6 +3,7 @@ import { Coffee, Mountain, Sparkles } from "lucide-react";
 import { ArrowRight, Lightbulb, Mic2, Megaphone, Palette, Users, Handshake, Check } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { EVENT_COLLABORATION, eventCollaborationWaUrl } from "@/data/event-collaboration";
+import { CollaborationInterestForm } from "@/components/collaboration-interest-form";
 import stagePhoto from "@/assets/momen-event-panggung.jpg";
 
 const supportIcons = [Lightbulb, Mic2, Megaphone, Palette, Users];
@@ -78,6 +79,8 @@ export function EventCollaboration() {
           </div>
         </div>
       </section>
+
+      <CollaborationInterestForm />
 
       <section aria-labelledby="eo-support-title" className="bg-muted text-foreground">
         <div className="mx-auto max-w-6xl px-5 py-9 sm:px-8 sm:py-12">

@@ -32,3 +32,21 @@ export function eventCollaborationWaUrl(model?: string, concept?: string): strin
   const message = `Halo Nempo.id, saya ingin berdiskusi tentang kolaborasi acara untuk café atau tempat wisata.${selected ? ` Saya tertarik dengan skema ${selected.title}.` : ""}${idea ? ` Saya tertarik dengan contoh konsep "${idea.title}".` : ""} Mari bahas konsep, kebutuhan venue, dan kesepakatan kerja sama yang saling menguntungkan.`;
   return `${NEMPO_WA_URL}?text=${encodeURIComponent(message)}`;
 }
+
+export type CollaborationInterest = { name: string; venueName: string; venueType: string; city: string; model: string; concept: string; notes: string };
+
+export function collaborationInterestWaUrl(d: CollaborationInterest): string {
+  const model = EVENT_COLLABORATION.models.find(m => m.id === d.model)?.title ?? "Belum tahu, mau diskusi";
+  const concept = EVENT_COLLABORATION.concepts.find(c => c.id === d.concept)?.title ?? "Belum ada / ide sendiri";
+  const lines = [
+    "Halo Nempo.id, saya tertarik kolaborasi acara.",
+    "",
+    `Nama: ${d.name}`,
+    `Tempat: ${d.venueName} (${d.venueType})`,
+    `Kota: ${d.city}`,
+    `Skema minat: ${model}`,
+    `Konsep minat: ${concept}`,
+  ];
+  if (d.notes) lines.push(`Catatan: ${d.notes}`);
+  return `${NEMPO_WA_URL}?text=${encodeURIComponent(lines.join("\n"))}`;
+}
