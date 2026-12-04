@@ -17,6 +17,10 @@ export const EVENT_COLLABORATION = {
     { id: "festival-alam", title: "Festival Musik Alam", venue: "Tempat Wisata", mood: "Megah & meriah", model: "Tiket", description: "Konser terbuka dengan latar alam, tenant kuliner, dan line-up talent untuk menarik pengunjung dari luar kota.", highlights: ["Line-up talent", "Tenant kuliner", "Tiket online"] },
     { id: "camping-night", title: "Camping & Api Unggun", venue: "Tempat Wisata", mood: "Akrab & petualang", model: "Tiket", description: "Malam berkemah dengan musik api unggun, games kelompok, dan sesi foto pagi untuk keluarga maupun komunitas.", highlights: ["Musik api unggun", "Games kelompok", "Dokumentasi pagi"] },
   ],
+  talentOptions: {
+    music: ["Bajidor Etnik", "Dangdut", "Full Band", "Akustik"],
+    dancer: ["Modern Dance", "Tradisional Dance", "Penari latar lainnya"],
+  },
   support: [
     { id: "concept", title: "Konsep Acara", description: "Ide, tema, dan alur acara yang sesuai dengan suasana serta karakter tempat Anda." },
     { id: "talent", title: "Talent", description: "Pilihan pengisi acara yang relevan dengan audiens, dari musik sampai pertunjukan kreatif." },
@@ -33,7 +37,7 @@ export function eventCollaborationWaUrl(model?: string, concept?: string): strin
   return `${NEMPO_WA_URL}?text=${encodeURIComponent(message)}`;
 }
 
-export type CollaborationInterest = { name: string; venueName: string; venueType: string; city: string; model: string; concept: string; notes: string };
+export type CollaborationInterest = { name: string; venueName: string; venueType: string; city: string; model: string; concept: string; notes: string; talents: string[] };
 
 export function collaborationInterestWaUrl(d: CollaborationInterest): string {
   const model = EVENT_COLLABORATION.models.find(m => m.id === d.model)?.title ?? "Belum tahu, mau diskusi";
@@ -47,6 +51,7 @@ export function collaborationInterestWaUrl(d: CollaborationInterest): string {
     `Skema minat: ${model}`,
     `Konsep minat: ${concept}`,
   ];
+  if (d.talents.length) lines.push(`Talent diminati: ${d.talents.join(", ")}`);
   if (d.notes) lines.push(`Catatan: ${d.notes}`);
   return `${NEMPO_WA_URL}?text=${encodeURIComponent(lines.join("\n"))}`;
 }

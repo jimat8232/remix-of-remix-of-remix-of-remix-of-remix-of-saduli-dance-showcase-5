@@ -80,6 +80,21 @@ export function EventCollaboration() {
         </div>
       </section>
 
+      <section aria-labelledby="eo-talent-title" className="border-b border-border bg-background text-foreground">
+        <div className="mx-auto max-w-6xl px-5 py-9 sm:px-8 sm:py-12">
+          <p className="text-xs font-bold uppercase text-primary">Pilihan talent</p>
+          <h2 id="eo-talent-title" className="mt-2 text-2xl font-bold sm:text-3xl">Musik dan penari untuk setiap suasana.</h2>
+          <div className="mt-6 grid gap-4 sm:grid-cols-2">
+            {([["Pilihan Musik", Mic2, EVENT_COLLABORATION.talentOptions.music], ["Dancer", Sparkles, EVENT_COLLABORATION.talentOptions.dancer]] as const).map(([label, Icon, opts]) => (
+              <div key={label} className="rounded-xl border border-border bg-card p-5 shadow-sm">
+                <h3 className="flex items-center gap-2 text-lg font-bold"><Icon className="size-5 text-primary" />{label}</h3>
+                <ul className="mt-4 flex flex-wrap gap-2">{opts.map(o => <li key={o} className="rounded-full bg-primary/10 px-3 py-1.5 text-sm font-medium text-primary">{o}</li>)}</ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <CollaborationInterestForm />
 
       <section aria-labelledby="eo-support-title" className="bg-muted text-foreground">
