@@ -3,6 +3,7 @@
 ## Raksa Bumi
 - [x] Pasang kunci kata sandi Raksa Bumi termasuk Donasi Bibit dan uji akses
 - [x] Hapus bagian Relawan Raksa Bumi dari beranda Nempo
+- [x] Munculkan kembali tombol download aplikasi di beranda Nempo
 
 ## Proposal Tahun Baru Budaya Garut
 - [x] Ganti hanya foto latar slide terakhir dengan foto penari yang dikirim

@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import { Users, X } from "lucide-react";
 import { Link, useLocation } from "@/lib/wouter";
 import { isBannerSnoozed } from "@/lib/install-app";
+import { DownloadAppBanner } from "@/components/download-app-banner";
 
 const KOMUNITAS_BANNER_KEY = "nempo-komunitas-banner-dismissed-at";
 
@@ -31,6 +32,7 @@ export function InstallAppBanner() {
     try { localStorage.setItem(KOMUNITAS_BANNER_KEY, String(Date.now())); } catch { /* ignore */ }
   };
 
+  if (location === "/") return <DownloadAppBanner />;
   if (!visible || location.startsWith("/recruitment")) return null;
 
   return (
