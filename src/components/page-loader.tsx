@@ -1,30 +1,12 @@
-import { useEffect, useState } from "react";
 import { BRAND_COPY } from "@/data/brand-copy";
-
-const TIPS = [
-  BRAND_COPY.positioning,
-  BRAND_COPY.services,
-  BRAND_COPY.tagline,
-];
+import { useLoadingMessage } from "@/hooks/use-loading-message";
 
 interface PageLoaderProps {
   text?: string;
 }
 
 export function PageLoader({ text = BRAND_COPY.loading }: PageLoaderProps) {
-  const [tip, setTip] = useState(TIPS[0]);
-  const [fadeTip, setFadeTip] = useState(true);
-
-  useEffect(() => {
-    const iv = setInterval(() => {
-      setFadeTip(false);
-      setTimeout(() => {
-        setTip(TIPS[Math.floor(Math.random() * TIPS.length)]);
-        setFadeTip(true);
-      }, 300);
-    }, 3000);
-    return () => clearInterval(iv);
-  }, []);
+  const tip = useLoadingMessage();
 
   return (
     <>
@@ -128,19 +110,19 @@ export function PageLoader({ text = BRAND_COPY.loading }: PageLoaderProps) {
           borderRadius: 16,
           padding: "12px 16px",
           transition: "opacity 0.3s ease",
-          opacity: fadeTip ? 1 : 0,
+          minHeight: 100,
         }}>
           <p style={{
             fontSize: 10, fontWeight: 700, color: "#0194f3",
             textTransform: "uppercase", letterSpacing: "0.08em",
             margin: "0 0 4px",
           }}>
-            Kenal Lebih Dekat
+            {tip.topic}
           </p>
           <p style={{
             fontSize: 12, color: "#374151", lineHeight: 1.6, margin: 0,
           }}>
-            {tip}
+            {tip.text}
           </p>
         </div>
       </div>

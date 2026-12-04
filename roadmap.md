@@ -56,6 +56,7 @@
 - [x] Ganti Fakta Menarik menjadi Kenal Lebih Dekat
 
 ## Cuplikan SEO dan loading
+- [ ] Variasikan pesan loading tentang motivasi, event, kreativitas, dan bisnis
 - [x] Terapkan Partner Bisnis & Kreatif di Jawa Barat pada cuplikan utama
 - [x] Rapikan tiga kalimat identitas pada layar pembuka dan loading
 - [x] Verifikasi cuplikan dan tampilan ponsel

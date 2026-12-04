@@ -1,4 +1,5 @@
 import { TandukBersinar } from "@/components/tanduk-bersinar";
+import { useLoadingMessage } from "@/hooks/use-loading-message";
 
 const LOGO_SRC = `${import.meta.env.BASE_URL}Assets/Logo/nempo-new.webp`;
 
@@ -23,6 +24,7 @@ const GAYA = `
 
 /** Layar biru dengan tanduk menyala dan logo n, dipakai saat pindah halaman dan saat halaman dimuat. */
 export function LogoLoader({ pudar = false }: { pudar?: boolean }) {
+  const message = useLoadingMessage();
   return (
     <div className="ll-layar" data-pudar={pudar} role="status" aria-label="Memuat halaman">
       <style>{GAYA}</style>
@@ -35,6 +37,10 @@ export function LogoLoader({ pudar = false }: { pudar?: boolean }) {
         </div>
         <div className="ll-logo">
           <img src={LOGO_SRC} alt="" decoding="async" />
+        </div>
+        <div className="relative z-10 mt-8 min-h-24 w-full max-w-xs text-center text-primary-foreground" aria-live="polite">
+          <p className="text-xs font-semibold">{message.topic}</p>
+          <p className="mt-2 text-sm leading-relaxed">{message.text}</p>
         </div>
       </div>
     </div>

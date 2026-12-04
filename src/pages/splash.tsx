@@ -1,12 +1,14 @@
 import { useEffect, useState } from "react";
 import { BRAND_COPY } from "@/data/brand-copy";
 import { TandukBersinar } from "@/components/tanduk-bersinar";
+import { useLoadingMessage } from "@/hooks/use-loading-message";
 
 interface Props { onDone: () => void; }
 
 const LOGO_SRC = `${import.meta.env.BASE_URL}Assets/Logo/nempo-new.webp`;
 
 export default function SplashScreen({ onDone }: Props) {
+  const loadingMessage = useLoadingMessage();
   const [fading,   setFading]   = useState(false);
   const [progress, setProgress] = useState(0);
 
@@ -214,8 +216,8 @@ export default function SplashScreen({ onDone }: Props) {
               willChange: "width",
             }} />
           </div>
-          <p style={{ color: "rgba(255,255,255,0.5)", fontSize: 10, fontWeight: 500, letterSpacing: "0.07em" }}>
-            {BRAND_COPY.loading}
+          <p className="min-h-12 w-full max-w-xs text-center text-xs leading-relaxed text-primary-foreground" aria-live="polite">
+            {loadingMessage.text}
           </p>
         </div>
       </div>

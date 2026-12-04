@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { EVENT_COLLABORATION, eventCollaborationWaUrl } from "./event-collaboration";
+import { EVENT_COLLABORATION, eventCollaborationWaUrl, collaborationInterestWaUrl } from "./event-collaboration";
 
 describe("venue collaboration agreements", () => {
   it("offers talent fee, sharing and ticketing without a fixed rate", () => {
@@ -16,5 +16,14 @@ describe("venue collaboration agreements", () => {
     const url = new URL(eventCollaborationWaUrl("sharing"));
     expect(url.pathname).toBe("/6285724981356");
     expect(url.searchParams.get("text")).toContain("skema Sharing");
+  });
+  it("carries the Mobile Legends concept into a consultation", () => {
+    const url = new URL(eventCollaborationWaUrl(undefined, "mobile-legends"));
+    expect(url.searchParams.get("text")).toContain('konsep "Turnamen Mobile Legends"');
+  });
+  it("carries the selected esports concept from the interest form to WhatsApp", () => {
+    const url = new URL(collaborationInterestWaUrl({ name: "Rani", venueName: "Café Komunitas", venueType: "Café", city: "Garut", model: "sharing", concept: "nobar-esports", notes: "Sabtu malam", talents: ["Akustik"] }));
+    expect(url.searchParams.get("text")).toContain("Konsep minat: Nobar Esports & Mabar");
+    expect(url.searchParams.get("text")).toContain("Skema minat: Sharing");
   });
 });
