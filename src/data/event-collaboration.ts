@@ -9,6 +9,14 @@ export const EVENT_COLLABORATION = {
     { id: "sharing", title: "Sharing", description: "Kerja sama berbagi hasil dengan perhitungan, pembagian, dan tanggung jawab yang disepakati bersama." },
     { id: "ticketing", title: "Tiket", description: "Acara berbasis tiket, dengan harga, pengelolaan, serta pembagian hasil yang dibahas sejak awal." },
   ],
+  concepts: [
+    { id: "acoustic-night", title: "Akustik Senja", venue: "Café", mood: "Hangat & santai", model: "Fee Talent", description: "Live akustik saat matahari terbenam, request lagu dari pengunjung, dan menu spesial malam itu.", highlights: ["Live akustik 2 sesi", "Request lagu", "Menu edisi senja"] },
+    { id: "open-mic", title: "Open Mic Anak Muda", venue: "Café", mood: "Seru & komunitas", model: "Sharing", description: "Panggung terbuka untuk musisi, penyair, dan stand-up lokal yang membawa komunitasnya ke tempat Anda.", highlights: ["Pendaftaran penampil", "Host & MC", "Konten media sosial"] },
+    { id: "nobar", title: "Nobar & Kuis Seru", venue: "Café", mood: "Ramai & interaktif", model: "Sharing", description: "Nonton bareng pertandingan atau film, ditambah kuis dan hadiah dari sponsor untuk menahan pengunjung lebih lama.", highlights: ["Layar & sound", "Kuis berhadiah", "Paket menu nobar"] },
+    { id: "budaya-sunda", title: "Pentas Budaya Sunda", venue: "Tempat Wisata", mood: "Khas & berkesan", model: "Fee Talent", description: "Tari tradisional, kecapi suling, atau jaipongan sebagai daya tarik wisatawan di akhir pekan.", highlights: ["Tari & musik tradisi", "Spot foto kostum", "Jadwal rutin akhir pekan"] },
+    { id: "festival-alam", title: "Festival Musik Alam", venue: "Tempat Wisata", mood: "Megah & meriah", model: "Tiket", description: "Konser terbuka dengan latar alam, tenant kuliner, dan line-up talent untuk menarik pengunjung dari luar kota.", highlights: ["Line-up talent", "Tenant kuliner", "Tiket online"] },
+    { id: "camping-night", title: "Camping & Api Unggun", venue: "Tempat Wisata", mood: "Akrab & petualang", model: "Tiket", description: "Malam berkemah dengan musik api unggun, games kelompok, dan sesi foto pagi untuk keluarga maupun komunitas.", highlights: ["Musik api unggun", "Games kelompok", "Dokumentasi pagi"] },
+  ],
   support: [
     { id: "concept", title: "Konsep Acara", description: "Ide, tema, dan alur acara yang sesuai dengan suasana serta karakter tempat Anda." },
     { id: "talent", title: "Talent", description: "Pilihan pengisi acara yang relevan dengan audiens, dari musik sampai pertunjukan kreatif." },
@@ -18,8 +26,9 @@ export const EVENT_COLLABORATION = {
   ],
 } as const;
 
-export function eventCollaborationWaUrl(model?: string): string {
+export function eventCollaborationWaUrl(model?: string, concept?: string): string {
   const selected = EVENT_COLLABORATION.models.find(item => item.id === model);
-  const message = `Halo Nempo.id, saya ingin berdiskusi tentang kolaborasi acara untuk café atau tempat wisata.${selected ? ` Saya tertarik dengan skema ${selected.title}.` : ""} Mari bahas konsep, kebutuhan venue, dan kesepakatan kerja sama yang saling menguntungkan.`;
+  const idea = EVENT_COLLABORATION.concepts.find(item => item.id === concept);
+  const message = `Halo Nempo.id, saya ingin berdiskusi tentang kolaborasi acara untuk café atau tempat wisata.${selected ? ` Saya tertarik dengan skema ${selected.title}.` : ""}${idea ? ` Saya tertarik dengan contoh konsep "${idea.title}".` : ""} Mari bahas konsep, kebutuhan venue, dan kesepakatan kerja sama yang saling menguntungkan.`;
   return `${NEMPO_WA_URL}?text=${encodeURIComponent(message)}`;
 }
