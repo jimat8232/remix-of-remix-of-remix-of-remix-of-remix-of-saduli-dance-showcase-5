@@ -35,7 +35,7 @@
 ## Nempo Team
 - [x] Kata sandi tim diganti
 - [x] Tombol unduh backup semua data frontend & backend
-- [ ] Pulihkan konten bawaan situs yang hilang setelah remix (Tour & Travel, daftar harga tim, arsip media)
+- [x] Pulihkan konten bawaan situs yang hilang setelah remix (Tour & Travel, daftar harga tim, arsip media)
 
 ## Lain-lain
 - [ ] Publikasikan aplikasi
@@ -70,10 +70,12 @@
 - [ ] Verifikasi gambar dan tautan banner di beranda
 
 ## Ketahanan konten saat remix
-- [ ] Periksa media dan konten bawaan yang tersimpan di proyek
-- [ ] Lengkapi pemulihan konten yang masih bergantung pada data lama
-- [ ] Uji kelengkapan dan catat batasan akun serta data pribadi
-- [ ] Pilih foto penutup pengganti dari foto penari yang sudah tersimpan
+- [x] Periksa media dan konten bawaan yang tersimpan di proyek
+- [x] Lengkapi pemulihan konten yang masih bergantung pada data lama
+- [x] Uji kelengkapan dan catat batasan akun serta data pribadi
+- [x] Pilih foto penutup pengganti dari foto penari yang sudah tersimpan
+- [ ] Unggah ulang file lama ke storage (lomba-pendaftaran, yearbook-moments, team-documents, event-posters)
+- [ ] Buat akun admin lalu konfirmasi email agar hak akses otomatis terpasang
 
 ## Kolaborasi Event Organizer
 - [x] Hilangkan ikon bintang pada halaman kolaborasi café
