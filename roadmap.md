@@ -58,3 +58,24 @@
 - [x] Terapkan Partner Bisnis & Kreatif di Jawa Barat pada cuplikan utama
 - [x] Rapikan tiga kalimat identitas pada layar pembuka dan loading
 - [x] Verifikasi cuplikan dan tampilan ponsel
+
+## Pop-up download aplikasi
+- [ ] Rapikan tombol dan pop-up pemasangan sesuai perangkat
+- [ ] Uji pemasangan browser, pembatalan, dan panduan alternatif
+
+## Banner Kala Muda
+- [ ] Ganti video animasi dengan gambar diam yang lebih ringan
+- [ ] Verifikasi gambar dan tautan banner di beranda
+
+## Ketahanan konten saat remix
+- [ ] Periksa media dan konten bawaan yang tersimpan di proyek
+- [ ] Lengkapi pemulihan konten yang masih bergantung pada data lama
+- [ ] Uji kelengkapan dan catat batasan akun serta data pribadi
+- [ ] Pilih foto penutup pengganti dari foto penari yang sudah tersimpan
+
+## Kolaborasi Event Organizer
+- [ ] Kembalikan halaman EO semula; hanya pembuka dan tautan kolaborasi di bagian awal
+- [ ] Pindahkan detail kolaborasi café dan tempat wisata ke halaman sendiri
+- [ ] Jelaskan pilihan fee talent, sharing, tiket dan lima dukungan acara
+- [ ] Uji tombol konsultasi dan tampilan ponsel serta komputer
+- [ ] Selaraskan desain pembuka dan halaman kolaborasi dengan gaya EO

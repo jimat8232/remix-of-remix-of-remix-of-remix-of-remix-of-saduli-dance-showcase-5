@@ -1,11 +1,11 @@
 {
-  "asset_id": "b76a3398-5d21-4c4c-afca-48188b94e0e7",
-  "content_type": "image/webp",
-  "created_at": "2026-12-02T17:33:48Z",
-  "original_filename": "raksa-produk-pot.webp",
-  "project_id": "84a73da0-2924-4677-9f77-838a930552eb",
-  "r2_key": "a/v1/84a73da0-2924-4677-9f77-838a930552eb/b76a3398-5d21-4c4c-afca-48188b94e0e7/raksa-produk-pot.webp",
+  "version": 1,
+  "asset_id": "b5383f72-cb1d-4f5a-acee-3fc6b9ad3968",
+  "project_id": "218f2d65-c6c0-42a1-b81d-2b5fe8edaf09",
+  "url": "/__l5e/assets-v1/b5383f72-cb1d-4f5a-acee-3fc6b9ad3968/9-raksa-produk-pot.webp",
+  "r2_key": "a/v1/218f2d65-c6c0-42a1-b81d-2b5fe8edaf09/b5383f72-cb1d-4f5a-acee-3fc6b9ad3968/9-raksa-produk-pot.webp",
+  "original_filename": "9-raksa-produk-pot.webp",
   "size": 37774,
-  "url": "/__l5e/assets-v1/b76a3398-5d21-4c4c-afca-48188b94e0e7/raksa-produk-pot.webp",
-  "version": 1
+  "content_type": "image/webp",
+  "created_at": "2026-12-04T08:51:49Z"
 }

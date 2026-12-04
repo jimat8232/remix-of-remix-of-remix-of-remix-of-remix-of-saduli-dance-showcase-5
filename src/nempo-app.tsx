@@ -61,6 +61,7 @@ const DigitalRecipeDemoPage = lazyWithRetry(() => import("@/pages/digital-recipe
 const DigitalHumanResourceDemoPage = lazyWithRetry(() => import("@/pages/digital-human-resource-demo"));
 const DigitalLinkBioDemoPage = lazyWithRetry(() => import("@/pages/digital-link-bio-demo"));
 const EventOrganizerPage = lazyWithRetry(() => import("@/pages/event-organizer"));
+const KolaborasiAcaraPage = lazyWithRetry(() => import("@/pages/kolaborasi-acara"));
 const WeddingOrganizerPage = lazyWithRetry(() => import("@/pages/wedding-organizer"));
 const InvitationDemoPage = lazyWithRetry(() => import("@/pages/invitation-demo"));
 const WeddingInvitationPage = lazyWithRetry(() => import("@/pages/wedding-invitation"));
@@ -195,6 +196,7 @@ function Router() {
       <Route path="/digital-services/link-bio" component={DigitalLinkBioDemoPage} />
       <Route path="/digital-services" component={DigitalServicesPage} />
       <Route path="/event-organizer" component={EventOrganizerPage} />
+      <Route path="/kolaborasi-acara" component={KolaborasiAcaraPage} />
       <Route path="/wedding-organizer" component={WeddingOrganizerPage} />
       <Route path="/wedding-invitation/tema/:slug" component={InvitationDemoPage} />
       <Route path="/wedding-invitation" component={WeddingInvitationPage} />

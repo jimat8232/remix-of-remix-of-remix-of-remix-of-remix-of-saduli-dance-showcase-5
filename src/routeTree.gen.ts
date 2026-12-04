@@ -17,8 +17,10 @@ import { Route as ClientAccessRouteImport } from './routes/client-access'
 import { Route as CustomGarutRouteImport } from './routes/custom-garut'
 import { Route as DesignCreativeRouteImport } from './routes/design-creative'
 import { Route as DonasiBibitRouteImport } from './routes/donasi-bibit'
+import { Route as EventOrganizerRouteImport } from './routes/event-organizer'
 import { Route as GarutBeansRouteImport } from './routes/garut-beans'
 import { Route as GgsHairStudioRouteImport } from './routes/ggs-hair-studio'
+import { Route as KolaborasiAcaraRouteImport } from './routes/kolaborasi-acara'
 import { Route as LombaRouteImport } from './routes/lomba'
 import { Route as MerchandiseRouteImport } from './routes/merchandise'
 import { Route as PasarSeniGarut2026RouteImport } from './routes/pasar-seni-garut-2026'
@@ -120,6 +122,11 @@ const DonasiBibitRoute = DonasiBibitRouteImport.update({
   path: '/donasi-bibit',
   getParentRoute: () => rootRouteImport,
 } as any)
+const EventOrganizerRoute = EventOrganizerRouteImport.update({
+  id: '/event-organizer',
+  path: '/event-organizer',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const GarutBeansRoute = GarutBeansRouteImport.update({
   id: '/garut-beans',
   path: '/garut-beans',
@@ -128,6 +135,11 @@ const GarutBeansRoute = GarutBeansRouteImport.update({
 const GgsHairStudioRoute = GgsHairStudioRouteImport.update({
   id: '/ggs-hair-studio',
   path: '/ggs-hair-studio',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KolaborasiAcaraRoute = KolaborasiAcaraRouteImport.update({
+  id: '/kolaborasi-acara',
+  path: '/kolaborasi-acara',
   getParentRoute: () => rootRouteImport,
 } as any)
 const LombaRoute = LombaRouteImport.update({
@@ -456,8 +468,10 @@ export interface FileRoutesByFullPath {
   '/custom-garut': typeof CustomGarutRoute
   '/design-creative': typeof DesignCreativeRoute
   '/donasi-bibit': typeof DonasiBibitRoute
+  '/event-organizer': typeof EventOrganizerRoute
   '/garut-beans': typeof GarutBeansRouteWithChildren
   '/ggs-hair-studio': typeof GgsHairStudioRouteWithChildren
+  '/kolaborasi-acara': typeof KolaborasiAcaraRoute
   '/lomba': typeof LombaRoute
   '/merchandise': typeof MerchandiseRoute
   '/pasar-seni-garut-2026': typeof PasarSeniGarut2026Route
@@ -528,8 +542,10 @@ export interface FileRoutesByTo {
   '/custom-garut': typeof CustomGarutRoute
   '/design-creative': typeof DesignCreativeRoute
   '/donasi-bibit': typeof DonasiBibitRoute
+  '/event-organizer': typeof EventOrganizerRoute
   '/garut-beans': typeof GarutBeansRouteWithChildren
   '/ggs-hair-studio': typeof GgsHairStudioRouteWithChildren
+  '/kolaborasi-acara': typeof KolaborasiAcaraRoute
   '/lomba': typeof LombaRoute
   '/merchandise': typeof MerchandiseRoute
   '/pasar-seni-garut-2026': typeof PasarSeniGarut2026Route
@@ -601,8 +617,10 @@ export interface FileRoutesById {
   '/custom-garut': typeof CustomGarutRoute
   '/design-creative': typeof DesignCreativeRoute
   '/donasi-bibit': typeof DonasiBibitRoute
+  '/event-organizer': typeof EventOrganizerRoute
   '/garut-beans': typeof GarutBeansRouteWithChildren
   '/ggs-hair-studio': typeof GgsHairStudioRouteWithChildren
+  '/kolaborasi-acara': typeof KolaborasiAcaraRoute
   '/lomba': typeof LombaRoute
   '/merchandise': typeof MerchandiseRoute
   '/pasar-seni-garut-2026': typeof PasarSeniGarut2026Route
@@ -675,8 +693,10 @@ export interface FileRouteTypes {
     | '/custom-garut'
     | '/design-creative'
     | '/donasi-bibit'
+    | '/event-organizer'
     | '/garut-beans'
     | '/ggs-hair-studio'
+    | '/kolaborasi-acara'
     | '/lomba'
     | '/merchandise'
     | '/pasar-seni-garut-2026'
@@ -747,8 +767,10 @@ export interface FileRouteTypes {
     | '/custom-garut'
     | '/design-creative'
     | '/donasi-bibit'
+    | '/event-organizer'
     | '/garut-beans'
     | '/ggs-hair-studio'
+    | '/kolaborasi-acara'
     | '/lomba'
     | '/merchandise'
     | '/pasar-seni-garut-2026'
@@ -819,8 +841,10 @@ export interface FileRouteTypes {
     | '/custom-garut'
     | '/design-creative'
     | '/donasi-bibit'
+    | '/event-organizer'
     | '/garut-beans'
     | '/ggs-hair-studio'
+    | '/kolaborasi-acara'
     | '/lomba'
     | '/merchandise'
     | '/pasar-seni-garut-2026'
@@ -892,8 +916,10 @@ export interface RootRouteChildren {
   CustomGarutRoute: typeof CustomGarutRoute
   DesignCreativeRoute: typeof DesignCreativeRoute
   DonasiBibitRoute: typeof DonasiBibitRoute
+  EventOrganizerRoute: typeof EventOrganizerRoute
   GarutBeansRoute: typeof GarutBeansRouteWithChildren
   GgsHairStudioRoute: typeof GgsHairStudioRouteWithChildren
+  KolaborasiAcaraRoute: typeof KolaborasiAcaraRoute
   LombaRoute: typeof LombaRoute
   MerchandiseRoute: typeof MerchandiseRoute
   PasarSeniGarut2026Route: typeof PasarSeniGarut2026Route
@@ -998,6 +1024,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DonasiBibitRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/event-organizer': {
+      id: '/event-organizer'
+      path: '/event-organizer'
+      fullPath: '/event-organizer'
+      preLoaderRoute: typeof EventOrganizerRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/garut-beans': {
       id: '/garut-beans'
       path: '/garut-beans'
@@ -1010,6 +1043,13 @@ declare module '@tanstack/react-router' {
       path: '/ggs-hair-studio'
       fullPath: '/ggs-hair-studio'
       preLoaderRoute: typeof GgsHairStudioRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kolaborasi-acara': {
+      id: '/kolaborasi-acara'
+      path: '/kolaborasi-acara'
+      fullPath: '/kolaborasi-acara'
+      preLoaderRoute: typeof KolaborasiAcaraRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/lomba': {
@@ -1522,8 +1562,10 @@ const rootRouteChildren: RootRouteChildren = {
   CustomGarutRoute: CustomGarutRoute,
   DesignCreativeRoute: DesignCreativeRoute,
   DonasiBibitRoute: DonasiBibitRoute,
+  EventOrganizerRoute: EventOrganizerRoute,
   GarutBeansRoute: GarutBeansRouteWithChildren,
   GgsHairStudioRoute: GgsHairStudioRouteWithChildren,
+  KolaborasiAcaraRoute: KolaborasiAcaraRoute,
   LombaRoute: LombaRoute,
   MerchandiseRoute: MerchandiseRoute,
   PasarSeniGarut2026Route: PasarSeniGarut2026Route,

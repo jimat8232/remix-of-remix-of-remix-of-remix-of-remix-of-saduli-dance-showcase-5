@@ -50,6 +50,7 @@ CREATE TABLE public.admin_allowlist (
 );
 
 CREATE TABLE public.banners (
+  builtin_key text,
   accent text,
   active boolean DEFAULT true,
   btn_text text,
@@ -444,6 +445,7 @@ ALTER TABLE ONLY public.wisata ADD CONSTRAINT wisata_pkey PRIMARY KEY (id);
 ALTER TABLE ONLY public.yearbook_photo_submissions ADD CONSTRAINT yearbook_photo_submissions_pkey PRIMARY KEY (id);
 
 -- 5. Indeks
+CREATE UNIQUE INDEX banners_builtin_key_unique ON public.banners (builtin_key) WHERE builtin_key IS NOT NULL;
 CREATE INDEX event_tickets_event_id_idx ON public.event_tickets USING btree (event_id);
 
 -- 6. RLS dinyalakan di semua tabel

@@ -1,7 +1,7 @@
 # Page architecture rules
 
 - Site videos use the shared viewport-aware native player (`nempo-organizer-video.tsx`), with clean autoplay, gesture-unlocked sound, offscreen pause, reduced-motion protection and a NEMPO-services fallback panel when a video errors or has not started within a timeout; why: one playback lifecycle prevents hidden videos from continuing sound and a video frame is never blank.
-- The Beranda carousel welcome-video slide shows its join-community caption from browser-safe `src/data/kala-muda-welcome.ts` over the video like every other banner, and the caption is hidden while the player's fallback panel is on screen; why: the video slide must read like the other banners and never stack two messages.
+- The Beranda Kala Muda welcome slide retains its legacy data kind but renders its bundled static poster and join-community caption, without importing or requesting the video; why: preserve existing banner keys while reducing downloads and playback work.
 
 - T-shirts reuse the clothing single-visible-photo spinner with aligned transparent frames and explicit angles; why: preserve the existing clothing controls without introducing overlapping images or claiming photo steps are a continuous 3D model.
 

@@ -21,7 +21,6 @@ import { NempoHomeCtaBanner } from "@/components/nempo-home-cta-banner";
 import { NempoOrganizerVideo } from "@/components/nempo-organizer-video";
 import comingSoonVideo from "@/assets/videos/pasar-seni-coming-soon.mp4";
 import comingSoonPoster from "@/assets/videos/pasar-seni-coming-soon-poster.jpg";
-import welcomeVideoUrl from "@/assets/videos/kala-muda-welcome-hd.mp4";
 import { KALA_MUDA_WELCOME_SLIDE, type KalaMudaWelcomeSlide } from "@/data/kala-muda-welcome";
 import { NempoPartnershipCarousel } from "@/components/nempo-partnership-carousel";
 import { NempoCreatorTeamCard } from "@/components/nempo-creator-team-card";
@@ -287,7 +286,6 @@ export default function Home() {
   const isAppFrame = typeof window !== "undefined" && new URLSearchParams(window.location.search).get("app") === "1";
   const { matchesCity } = useCityFilter();
   const [activeHero, setActiveHero] = useState(0);
-  const [welcomeVideoIssue, setWelcomeVideoIssue] = useState(false);
   const [activeEvent, setActiveEvent] = useState(0);
   const [activeDiskon, setActiveDiskon] = useState(0);
   const diskonTouchX = useRef(0);
@@ -725,19 +723,15 @@ export default function Home() {
               >
                 {isWelcomeVideo ? (
                   <>
-                    <NempoOrganizerVideo
-                      src={welcomeVideoUrl}
-                      poster={KALA_MUDA_WELCOME_SLIDE.image}
-                      label="Video selamat datang Kala Muda Community"
-                      sectionLabel="Video sambutan dalam carousel Beranda"
-                      className="h-full w-full"
-                      videoClassName="block h-full w-full bg-muted object-cover"
-                      active={isActive}
-                      controls={false}
-                      soundOnInteraction={false}
-                      onIssueChange={setWelcomeVideoIssue}
+                    <img
+                      src={slide.image}
+                      alt="Kala Muda Community, komunitas anak muda Garut"
+                      width={1280}
+                      height={720}
+                      loading={i === 0 ? "eager" : "lazy"}
+                      decoding="async"
+                      className="block h-full w-full bg-muted object-cover"
                     />
-                    {!welcomeVideoIssue && (
                       <div
                         className="pointer-events-none absolute inset-0"
                         style={{
@@ -746,7 +740,6 @@ export default function Home() {
                             : "linear-gradient(90deg, rgba(4,30,67,.25), transparent 65%)",
                         }}
                       />
-                    )}
                   </>
                 ) : isKalaMuda ? (
                   <div
@@ -795,7 +788,7 @@ export default function Home() {
                     />
                   </>
                 )}
-                {(!isWelcomeVideo || !welcomeVideoIssue) && <div
+                <div
                   className="absolute inset-x-0 bottom-0 top-0 flex flex-col justify-between p-4 md:p-7"
                   style={{ opacity: isActive ? 1 : 0, transition: "opacity 0.45s ease" }}
                 >
@@ -832,7 +825,7 @@ export default function Home() {
                       <ArrowRight className="h-3.5 w-3.5 text-[#0194f3]" />
                     </Link>
                   </div>
-                </div>}
+                </div>
               </div>
             );
           })}

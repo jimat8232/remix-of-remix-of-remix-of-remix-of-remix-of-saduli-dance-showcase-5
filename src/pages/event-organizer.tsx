@@ -11,6 +11,7 @@ import {
 } from "lucide-react";
 import { Burst, Reveal, Ring, SectionHead, StickerIcon, Squiggle, eoIconCss, hand } from "@/components/eo-style";
 import { EoStageLightsBg, EoStageScene } from "@/components/eo-stage-banner";
+import { SEO } from "@/components/seo";
 import { eoTestimonials as testimonials } from "@/data/eo-testimonials";
 import { LO_ADDONS, LO_EXCLUSION_NOTE, LO_TARIFFS, loRupiah } from "@/data/liaison-officer";
 
@@ -96,6 +97,7 @@ export default function EventOrganizerPage() {
 
   return (
     <Layout>
+      <SEO title="Event Organizer — Nempo.id" description="Produksi panggung, lighting, konsep acara, dan tim lapangan se-Jawa Barat. Jelajahi paket EO serta kolaborasi café dan tempat wisata." path="/event-organizer" />
       <div className="bg-background pb-14 text-foreground">
         <style>{eoIconCss}</style>
 
@@ -119,14 +121,21 @@ export default function EventOrganizerPage() {
               </Button>
             </div>
           </div>
-
-          <div className="relative mt-2">
-            <EoStageScene />
-          </div>
-
+          <div className="relative mt-2"><EoStageScene /></div>
           <svg className="pointer-events-none absolute bottom-0 left-0 w-full text-brand-sky" viewBox="0 0 1440 26" preserveAspectRatio="none" aria-hidden>
             <path d="M0,14 C240,26 480,2 720,12 C960,24 1200,4 1440,14 L1440,26 L0,26 Z" fill="currentColor" />
           </svg>
+        </section>
+
+        <section aria-labelledby="eo-collab-intro" className="eo-collaboration border-b border-dashed border-border bg-secondary text-foreground" data-no-deer>
+          <div className="mx-auto flex max-w-5xl flex-col items-start gap-5 px-6 py-7 sm:flex-row sm:items-center sm:justify-between sm:gap-8 sm:py-9">
+            <div className="max-w-2xl">
+              <p className={`${hand} mb-2 text-xl text-primary`}>bikin tempatmu punya cerita</p>
+              <h2 id="eo-collab-intro" className="text-xl font-extrabold leading-snug sm:text-2xl">Punya café atau tempat wisata?<br />Yuk, kolaborasi acara.</h2>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">Dari konsep hingga pelaksanaan, kita bangun acara yang saling menguntungkan. Pilih skema fee talent, sharing, atau tiket sesuai kesepakatan bersama.</p>
+            </div>
+            <Button asChild className="wed-sticker eo-btn-shine min-h-12 shrink-0 rounded-full px-6 font-semibold"><Link href="/kolaborasi-acara">Jelajahi kolaborasi<ArrowRight /></Link></Button>
+          </div>
         </section>
 
         {/* ── MARQUEE ── */}

@@ -1,4 +1,7 @@
 import { describe, expect, it } from "vitest";
+import { readdirSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+import { createHash } from "node:crypto";
 import {
   MEDIA_ARCHIVE_ENTRIES,
   MEDIA_ARCHIVE_ID,
@@ -7,8 +10,17 @@ import {
 } from "./media-archive";
 
 describe("media archive manifest", () => {
-  it("keeps all 13 media files that have a storage pointer", () => {
-    expect(MEDIA_ARCHIVE_ENTRIES).toHaveLength(13);
+  it("archives every media pointer and its bundled original for remix", () => {
+    const pointers = (dir: string): string[] => readdirSync(dir, { withFileTypes: true }).flatMap(entry => {
+      const path = join(dir, entry.name);
+      return entry.isDirectory() ? pointers(path) : entry.name.endsWith(".asset.json") ? [path] : [];
+    });
+    expect(MEDIA_ARCHIVE_ENTRIES.map(entry => entry.pointer).sort()).toEqual(pointers("src/assets").sort());
+    for (const entry of MEDIA_ARCHIVE_ENTRIES) {
+      const bytes = readFileSync(entry.pointer.replace(/\.asset\.json$/, ""));
+      expect(bytes.byteLength).toBe(entry.size);
+      expect(createHash("sha256").update(bytes).digest("hex")).toBe(entry.sha256);
+    }
   });
 
   it("records a checksum, a size and a pointer for every file", () => {

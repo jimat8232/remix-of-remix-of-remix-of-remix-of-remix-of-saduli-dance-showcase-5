@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowUpRight, MessageCircle } from "lucide-react";
 import type { ReactNode } from "react";
 import latarMewah from "@/assets/tahun-baru-latar-mewah.webp";
-import fotoPenutup from "@/assets/tahun-baru-penutup-penari.jpeg.asset.json";
+import fotoPenutup from "@/assets/tahun-baru-penutup-penari.jpeg";
 import {
   KONTEN_SANGGAR_TAHUN_BARU,
   KOMPOSISI_PENARI_TAHUN_BARU,
@@ -226,7 +226,7 @@ export function SlideTahunBaru({ id }: { id: JenisSlideTahunBaru }) {
       );
     case "penutup":
       return (
-        <Frame foto={fotoPenutup.url} shade="content" tampilkanKontak={false}>
+        <Frame foto={fotoPenutup} shade="content" tampilkanKontak={false}>
           <div className="my-auto max-w-[74%]">
             <p className="tbb-eyebrow">Terima Kasih</p>
             <h2 className="tbb-cover-title mt-[0.6cqw]">Hadirkan Pesona Nusantara di Acara Anda</h2>

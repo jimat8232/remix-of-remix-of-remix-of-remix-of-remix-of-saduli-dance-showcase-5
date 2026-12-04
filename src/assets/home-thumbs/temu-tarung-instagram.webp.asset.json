@@ -1,11 +1,11 @@
 {
-  "asset_id": "c083ab19-6a3a-4f16-8b6a-162dc85ca8b8",
-  "content_type": "image/webp",
-  "created_at": "2026-12-02T17:33:48Z",
-  "original_filename": "temu-tarung-instagram.webp",
-  "project_id": "84a73da0-2924-4677-9f77-838a930552eb",
-  "r2_key": "a/v1/84a73da0-2924-4677-9f77-838a930552eb/c083ab19-6a3a-4f16-8b6a-162dc85ca8b8/temu-tarung-instagram.webp",
+  "version": 1,
+  "asset_id": "8b86dc9d-7fc0-46b8-84dc-425cfb15cd48",
+  "project_id": "218f2d65-c6c0-42a1-b81d-2b5fe8edaf09",
+  "url": "/__l5e/assets-v1/8b86dc9d-7fc0-46b8-84dc-425cfb15cd48/17-temu-tarung-instagram.webp",
+  "r2_key": "a/v1/218f2d65-c6c0-42a1-b81d-2b5fe8edaf09/8b86dc9d-7fc0-46b8-84dc-425cfb15cd48/17-temu-tarung-instagram.webp",
+  "original_filename": "17-temu-tarung-instagram.webp",
   "size": 50130,
-  "url": "/__l5e/assets-v1/c083ab19-6a3a-4f16-8b6a-162dc85ca8b8/temu-tarung-instagram.webp",
-  "version": 1
+  "content_type": "image/webp",
+  "created_at": "2026-12-04T08:51:51Z"
 }
