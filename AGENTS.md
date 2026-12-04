@@ -33,6 +33,7 @@ use the editor.
 - The Nempo Team shared password is a constant in a server-only module, not a project secret; why: the owner wants every remix to open with the same password, and secrets do not carry over to a remix.
 - Migrated from github huiop62672/saduli-dance-showcase; schema lives in database/nempo-database.sql applied to Lovable Cloud; why: keep one schema source after migration.
 - Raksa Bumi leaf routes and its server functions verify the encrypted shared-password session; why: direct links and donation requests must not bypass the site gate, and password values stay in server-only secrets.
+- The Raksa Bumi session secret is always expanded with SHA-256 into a fixed-length signing key before it reaches the session library; why: the library refuses short signing keys, and a remix owner may save any value.
 - The home download banner opens a confirmation dialog using the existing browser install hook, consumes each browser offer once, and falls back to platform-specific steps; why: support installation and cancellation without inventing an APK download or changing community banners on other pages.
 - Search metadata uses the browser-safe SEO naming helpers for client-rendered pages and Raksa pages, with equivalent names in leaf route heads; why: navigation must not restore stale brand metadata after SSR.
 - Home search-preview copy and loading-screen identity share a browser-safe copy module; why: the first page and its loading screens must present the same positioning without hydration changing the search snippet.
