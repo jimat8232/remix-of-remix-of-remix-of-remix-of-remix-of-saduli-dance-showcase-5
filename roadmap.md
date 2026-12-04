@@ -53,3 +53,8 @@
 
 ## Tulisan beranda
 - [x] Ganti Fakta Menarik menjadi Kenal Lebih Dekat
+
+## Cuplikan SEO dan loading
+- [x] Terapkan Partner Bisnis & Kreatif di Jawa Barat pada cuplikan utama
+- [x] Rapikan tiga kalimat identitas pada layar pembuka dan loading
+- [x] Verifikasi cuplikan dan tampilan ponsel

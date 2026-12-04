@@ -1,22 +1,18 @@
 import { useEffect, useState } from "react";
+import { BRAND_COPY } from "@/data/brand-copy";
 
 const TIPS = [
-  "Nempo.id Organizer — tim kreatif di balik acara seru di Garut 🎉",
-  "Dari konsep sampai hari-H, semua kami yang urus 🎪",
-  "Wedding, gathering, sampai launching produk — kami siap 💍",
-  "Konten sosmedmu juga bisa kami garap biar makin rame 📱",
-  "Undangan digital kekinian? Tinggal pesan, beres ✉️",
-  "Website buat brand-mu? Kami bikinkan dari nol 💻",
-  "Desain kreatif yang bikin brand-mu beda dari yang lain 🎨",
-  "Ceritakan acara impianmu, kami wujudkan bareng-bareng ✨",
+  BRAND_COPY.positioning,
+  BRAND_COPY.services,
+  BRAND_COPY.tagline,
 ];
 
 interface PageLoaderProps {
   text?: string;
 }
 
-export function PageLoader({ text = "Memuat data…" }: PageLoaderProps) {
-  const [tip, setTip] = useState(() => TIPS[Math.floor(Math.random() * TIPS.length)]);
+export function PageLoader({ text = BRAND_COPY.loading }: PageLoaderProps) {
+  const [tip, setTip] = useState(TIPS[0]);
   const [fadeTip, setFadeTip] = useState(true);
 
   useEffect(() => {
@@ -90,14 +86,14 @@ export function PageLoader({ text = "Memuat data…" }: PageLoaderProps) {
             fontSize: 20, fontWeight: 900, color: "#111827",
             margin: 0, letterSpacing: "-0.02em", lineHeight: 1.15,
           }}>
-            Nempo.id <span style={{ color: "#0194f3" }}>Organizer</span>
+            Nempo.id
           </p>
           <p style={{
             fontSize: 10, fontWeight: 800, color: "#0194f3",
-            textTransform: "uppercase", letterSpacing: "0.28em",
+            letterSpacing: 0,
             margin: "2px 0 0",
           }}>
-            Layanan Kreatif Garut
+            {BRAND_COPY.services}
           </p>
         </div>
 
@@ -139,7 +135,7 @@ export function PageLoader({ text = "Memuat data…" }: PageLoaderProps) {
             textTransform: "uppercase", letterSpacing: "0.08em",
             margin: "0 0 4px",
           }}>
-            Tahukah Kamu?
+            Kenal Lebih Dekat
           </p>
           <p style={{
             fontSize: 12, color: "#374151", lineHeight: 1.6, margin: 0,

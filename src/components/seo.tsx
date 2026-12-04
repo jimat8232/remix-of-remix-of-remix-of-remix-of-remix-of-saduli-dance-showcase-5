@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { BRAND_COPY } from "@/data/brand-copy";
 import { SEO_BRAND, seoBrandTitle, seoBrandDescription, seoBrandCopy } from "@/lib/seo-brand";
 
 const SITE_NAME = "Nempo.id";
@@ -21,7 +22,7 @@ interface SEOProps {
 
 export function SEO({
   title,
-  description = "Nempo.id Organizer — event organizer, wedding organizer, undangan digital, desain, sosmed, talent, dan produk custom.",
+  description = BRAND_COPY.description,
   keywords,
   image,
   path = "/",

@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState, useRef } from "react";
+import { BRAND_COPY } from "@/data/brand-copy";
 import { SEO } from "@/components/seo";
 import musicomedyPoster from "@/assets/musicomedy-night-poster.webp";
 import { Layout } from "@/components/layout";
@@ -605,8 +606,8 @@ export default function Home() {
     <>
     <Layout>
       <SEO
-          title="Event, Wedding & Jasa Kreatif Garut"
-          description="Nempo.id Organizer — event organizer, wedding organizer, sosmed management, undangan digital, web development, dan design creative untuk acara dan bisnismu."
+          title={BRAND_COPY.title}
+          description={BRAND_COPY.description}
           keywords="event organizer garut, wedding organizer garut, sosmed management, undangan digital, web development, design creative"
         path="/"
       />

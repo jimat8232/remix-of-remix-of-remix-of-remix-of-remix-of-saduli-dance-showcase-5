@@ -35,3 +35,4 @@ use the editor.
 - Raksa Bumi leaf routes and its server functions verify the encrypted shared-password session; why: direct links and donation requests must not bypass the site gate, and password values stay in server-only secrets.
 - The home download banner uses the existing browser install hook with a platform-specific fallback dialog; why: restore actual app installation without inventing an APK download or changing community banners on other pages.
 - Search metadata uses the browser-safe SEO naming helpers for client-rendered pages and Raksa pages, with equivalent names in leaf route heads; why: navigation must not restore stale brand metadata after SSR.
+- Home search-preview copy and loading-screen identity share a browser-safe copy module; why: the first page and its loading screens must present the same positioning without hydration changing the search snippet.

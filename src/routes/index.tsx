@@ -1,23 +1,26 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { NempoShell } from "@/components/nempo-shell";
+import { BRAND_COPY } from "@/data/brand-copy";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Nempo.id — Event Organizer, Wedding & Layanan Kreatif" },
+      { title: BRAND_COPY.title },
       {
         name: "description",
         content:
-          "Bikin bareng Nempo.id: wedding & event organizer, undangan digital, kelola sosmed, website, desain, talent, dan sistem usaha. Ayo bikin acara bareng kita!",
+          BRAND_COPY.description,
       },
-      { property: "og:title", content: "Nempo.id — Event Organizer, Wedding & Layanan Kreatif" },
+      { property: "og:title", content: BRAND_COPY.title },
       {
         property: "og:description",
         content:
-          "Wujudkan acara dan kontenmu bareng Nempo.id: wedding, event, sosmed, website, desain, talent, dan sistem usaha di Garut dan Jawa Barat.",
+          BRAND_COPY.description,
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: BRAND_COPY.title },
+      { name: "twitter:description", content: BRAND_COPY.description },
     ],
   }),
   component: NempoShell,

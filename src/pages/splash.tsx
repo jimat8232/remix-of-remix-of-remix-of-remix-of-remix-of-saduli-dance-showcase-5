@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { BRAND_COPY } from "@/data/brand-copy";
 import { TandukBersinar } from "@/components/tanduk-bersinar";
 
 interface Props { onDone: () => void; }
@@ -161,10 +162,10 @@ export default function SplashScreen({ onDone }: Props) {
             }}>Nempo.id</div>
             <div style={{
               fontFamily: "'Plus Jakarta Sans','Inter',sans-serif",
-              fontWeight: 800, fontSize: "clamp(10px, 1.7dvh, 13px)", color: "rgba(255,255,255,0.75)",
-              letterSpacing: "0.35em", textTransform: "uppercase", marginTop: 6,
+              fontWeight: 600, fontSize: 11, color: "rgba(255,255,255,0.75)",
+              letterSpacing: 0, marginTop: 10,
               textShadow: "0 0 16px rgba(1,148,243,0.6)",
-            }}>ORGANIZER</div>
+            }}>{BRAND_COPY.services}</div>
           </div>
         </div>
 
@@ -176,10 +177,10 @@ export default function SplashScreen({ onDone }: Props) {
           willChange: "transform, opacity",
         }}>
           <p style={{ color: "rgba(255,255,255,0.82)", fontWeight: 600, fontSize: 14, lineHeight: 1.5 }}>
-            Wedding, event & layanan kreatif
+            {BRAND_COPY.positioning}
           </p>
           <p style={{ color: "rgba(255,255,255,0.5)", fontWeight: 400, fontSize: 12, marginTop: 2 }}>
-            Dari konsep sampai hari-H
+            {BRAND_COPY.tagline}
           </p>
         </div>
       </div>
@@ -214,7 +215,7 @@ export default function SplashScreen({ onDone }: Props) {
             }} />
           </div>
           <p style={{ color: "rgba(255,255,255,0.5)", fontSize: 10, fontWeight: 500, letterSpacing: "0.07em" }}>
-            Menyiapkan acaramu…
+            {BRAND_COPY.loading}
           </p>
         </div>
       </div>
