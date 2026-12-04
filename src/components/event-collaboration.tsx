@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Coffee, Mountain, Sparkles } from "lucide-react";
+import { Coffee, Mountain } from "lucide-react";
 import { ArrowRight, Lightbulb, Mic2, Megaphone, Palette, Users, Handshake, Check } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { EVENT_COLLABORATION, eventCollaborationWaUrl } from "@/data/event-collaboration";
@@ -68,7 +68,7 @@ export function EventCollaboration() {
                   <span className="text-xs text-muted-foreground">Saran: {concept.model}</span>
                 </div>
                 <h3 className="mt-4 text-lg font-bold">{concept.title}</h3>
-                <p className="mt-1 flex items-center gap-1 text-xs font-medium text-accent-foreground"><Sparkles className="size-3.5 text-primary" />{concept.mood}</p>
+                <p className="mt-1 text-xs font-medium text-accent-foreground">{concept.mood}</p>
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{concept.description}</p>
                 <ul className="mt-4 space-y-1.5">
                   {concept.highlights.map(h => <li key={h} className="flex items-start gap-2 text-sm"><Check className="mt-0.5 size-4 shrink-0 text-primary" />{h}</li>)}
@@ -85,7 +85,7 @@ export function EventCollaboration() {
           <p className="text-xs font-bold uppercase text-primary">Pilihan talent</p>
           <h2 id="eo-talent-title" className="mt-2 text-2xl font-bold sm:text-3xl">Musik dan penari untuk setiap suasana.</h2>
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
-            {([["Pilihan Musik", Mic2, EVENT_COLLABORATION.talentOptions.music], ["Dancer", Sparkles, EVENT_COLLABORATION.talentOptions.dancer]] as const).map(([label, Icon, opts]) => (
+            {([["Pilihan Musik", Mic2, EVENT_COLLABORATION.talentOptions.music], ["Dancer", Users, EVENT_COLLABORATION.talentOptions.dancer]] as const).map(([label, Icon, opts]) => (
               <div key={label} className="rounded-xl border border-border bg-card p-5 shadow-sm">
                 <h3 className="flex items-center gap-2 text-lg font-bold"><Icon className="size-5 text-primary" />{label}</h3>
                 <ul className="mt-4 flex flex-wrap gap-2">{opts.map(o => <li key={o} className="rounded-full bg-primary/10 px-3 py-1.5 text-sm font-medium text-primary">{o}</li>)}</ul>

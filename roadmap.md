@@ -1,6 +1,7 @@
 # Roadmap
 
 ## Raksa Bumi
+- [x] Pertahankan kata sandi saat remix tanpa pengisian secret Raksa; gunakan kode proposal Pasar Seni dan kunci sesi otomatis
 - [x] Pasang kunci kata sandi Raksa Bumi termasuk Donasi Bibit dan uji akses
 - [x] Hapus bagian Relawan Raksa Bumi dari beranda Nempo
 - [x] Munculkan kembali tombol download aplikasi di beranda Nempo
@@ -74,6 +75,8 @@
 - [ ] Pilih foto penutup pengganti dari foto penari yang sudah tersimpan
 
 ## Kolaborasi Event Organizer
+- [x] Hilangkan ikon bintang pada halaman kolaborasi café
+- [ ] Tambahkan contoh konsep nobar, Mobile Legends, dan acara interaktif lainnya
 - [ ] Kembalikan halaman EO semula; hanya pembuka dan tautan kolaborasi di bagian awal
 - [ ] Pindahkan detail kolaborasi café dan tempat wisata ke halaman sendiri
 - [ ] Jelaskan pilihan fee talent, sharing, tiket dan lima dukungan acara

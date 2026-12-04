@@ -1,4 +1,10 @@
 import { createHash, timingSafeEqual } from "node:crypto";
+import { cocokkanKodeProgram } from "./program-access.server";
+
+/** Reuse the existing server-only proposal code so remixes keep the same gate. */
+export function cocokkanKataSandiRaksa(input: string): boolean {
+  return cocokkanKodeProgram("pasar-seni-garut", input);
+}
 
 export function cocokkanKataSandi(input: string, expected: string): boolean {
   return timingSafeEqual(
@@ -11,4 +17,10 @@ export function cocokkanKataSandi(input: string, expected: string): boolean {
 // stored secret is always expanded into a fixed 64-character hex key.
 export function kunciSesi(raw: string): string {
   return createHash("sha256").update(raw, "utf8").digest("hex");
+}
+
+/** Domain-separated key: never use the proposal password as a signing key. */
+export function kunciSesiRaksa(managedKey: string): string {
+  if (!managedKey) throw new Error("Kunci otomatis Raksa Bumi belum tersedia.");
+  return kunciSesi(`nempo:raksa-session:v1:${managedKey}`);
 }
