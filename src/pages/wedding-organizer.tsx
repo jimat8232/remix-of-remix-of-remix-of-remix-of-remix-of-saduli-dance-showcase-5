@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { WeddingStageScene } from "@/components/wedding-stage-scene";
 import { Layout } from "@/components/layout";
 import { Button } from "@/components/ui/button";
 import { WeddingConceptStudio } from "@/components/wedding-concept-studio";
@@ -30,7 +31,7 @@ export default function WeddingOrganizerPage() {
       <div className="bg-wed-blush pb-14 text-wed-ink">
 
         {/* ── HERO ── */}
-        <section className="wed-hero-bg relative isolate overflow-hidden px-6 pb-20 pt-14 sm:pt-20">
+        <section className="wed-hero-bg relative isolate overflow-hidden px-6 pb-6 pt-14 sm:pt-20">
           {/* floating decor */}
           <Heart className="wed-float absolute left-[6%] top-16 h-8 w-8 fill-wed-rose/30 text-wed-rose/30" aria-hidden />
           <Heart className="wed-float-slow absolute right-[10%] top-24 h-12 w-12 fill-wed-rose/20 text-wed-rose/20" aria-hidden />
@@ -70,6 +71,7 @@ export default function WeddingOrganizerPage() {
           <svg className="absolute bottom-0 left-0 w-full text-wed-rose" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden>
             <path d="M0,32 C240,60 480,4 720,28 C960,52 1200,8 1440,32 L1440,60 L0,60 Z" fill="currentColor" />
           </svg>
+          <div className="relative mt-8"><WeddingStageScene /></div>
         </section>
 
         {/* ── MARQUEE RIBBON ── */}
