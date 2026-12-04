@@ -42,13 +42,13 @@ export function CollaborationInterestForm() {
 
   return (
     <section id="formulir-minat" aria-labelledby="eo-interest-title" className="scroll-mt-24 border-b border-border bg-secondary text-foreground">
-      <div className="mx-auto grid max-w-6xl gap-8 px-5 py-9 sm:px-8 sm:py-12 md:grid-cols-[1fr_1.4fr]">
+      <div className="mx-auto grid max-w-6xl gap-8 px-5 py-9 sm:px-8 sm:py-12 lg:grid-cols-[1fr_1.4fr]">
         <div>
           <p className="text-xs font-bold uppercase text-primary">Formulir minat</p>
           <h2 id="eo-interest-title" className="mt-2 text-2xl font-bold sm:text-3xl">Ceritakan tempat Anda, kami siapkan idenya.</h2>
           <p className="mt-3 max-w-md text-sm leading-relaxed text-muted-foreground">Isi singkat, lalu pesan otomatis terbuka di WhatsApp untuk dikirim ke tim Nempo.id.</p>
         </div>
-        <form onSubmit={onSubmit} noValidate className="grid gap-4 rounded-xl border border-border bg-card p-5 shadow-sm sm:grid-cols-2">
+        <form onSubmit={onSubmit} noValidate className="grid min-w-0 gap-4 rounded-xl border border-border bg-card p-5 shadow-sm sm:grid-cols-2">
           <div><Label htmlFor="ci-name">Nama Anda</Label><Input id="ci-name" name="name" maxLength={80} className="mt-1.5" />{err("name")}</div>
           <div><Label htmlFor="ci-venue">Nama café / tempat wisata</Label><Input id="ci-venue" name="venueName" maxLength={100} className="mt-1.5" />{err("venueName")}</div>
           <div><Label htmlFor="ci-type">Jenis tempat</Label><select id="ci-type" name="venueType" className={`${selectClass} mt-1.5`}><option>Café</option><option>Tempat Wisata</option></select></div>

@@ -84,4 +84,5 @@
 - [ ] Pindahkan detail kolaborasi café dan tempat wisata ke halaman sendiri
 - [ ] Jelaskan pilihan fee talent, sharing, tiket dan lima dukungan acara
 - [ ] Uji tombol konsultasi dan tampilan ponsel serta komputer
-- [ ] Selaraskan desain pembuka dan halaman kolaborasi dengan gaya EO
+- [x] Selaraskan desain pembuka dan halaman kolaborasi dengan gaya EO
+- [x] Rapikan halaman kolaborasi café agar presisi di semua layar
