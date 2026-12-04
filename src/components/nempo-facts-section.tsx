@@ -65,7 +65,7 @@ export function NempoFactsSection({ factIdx, onFactChange }: NempoFactsSectionPr
         <div className="flex items-center justify-between gap-3 border-b border-gray-50 px-4 pb-2 pt-4">
           <div className="min-w-0">
             <p className="mb-0.5 text-[10px] font-bold uppercase tracking-widest text-[#0194f3]">
-              Fakta Menarik
+              Kenal Lebih Dekat
             </p>
             <h2 className="text-xl font-extrabold leading-tight text-gray-900">
               Nempo.id{" "}
@@ -131,7 +131,7 @@ export function NempoFactsSection({ factIdx, onFactChange }: NempoFactsSectionPr
       <div className="hidden gap-6 p-6 sm:flex lg:gap-8 lg:p-8">
         <aside className="flex w-44 shrink-0 flex-col items-center justify-center gap-1.5 lg:w-52">
           <p className="self-start text-[10px] font-bold uppercase tracking-widest text-[#0194f3]">
-            Fakta Menarik
+            Kenal Lebih Dekat
           </p>
           <h2 className="self-start text-2xl font-extrabold leading-tight text-gray-900 lg:text-3xl">
             Nempo.id{" "}

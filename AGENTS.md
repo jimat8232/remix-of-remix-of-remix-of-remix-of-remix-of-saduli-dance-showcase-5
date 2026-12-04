@@ -34,3 +34,4 @@ use the editor.
 - Migrated from github huiop62672/saduli-dance-showcase; schema lives in database/nempo-database.sql applied to Lovable Cloud; why: keep one schema source after migration.
 - Raksa Bumi leaf routes and its server functions verify the encrypted shared-password session; why: direct links and donation requests must not bypass the site gate, and password values stay in server-only secrets.
 - The home download banner uses the existing browser install hook with a platform-specific fallback dialog; why: restore actual app installation without inventing an APK download or changing community banners on other pages.
+- Search metadata uses the browser-safe SEO naming helpers for client-rendered pages and Raksa pages, with equivalent names in leaf route heads; why: navigation must not restore stale brand metadata after SSR.

@@ -7,10 +7,10 @@ import type { BackupFile } from "@/lib/backup";
 export const Route = createFileRoute("/backup")({
   head: () => ({
     meta: [
-      { title: "Backup Data Nempo — Unduh Semua Data (JSON)" },
-      { name: "description", content: "Unduh cadangan lengkap seluruh data Nempo dalam satu file JSON." },
-      { property: "og:title", content: "Backup Data Nempo" },
-      { property: "og:description", content: "Cadangan lengkap seluruh data Nempo dalam satu file JSON." },
+      { title: "Backup Data Nempo.id — Unduh Semua Data (JSON)" },
+      { name: "description", content: "Unduh cadangan lengkap seluruh data Nempo.id dalam satu file JSON." },
+      { property: "og:title", content: "Backup Data Nempo.id" },
+      { property: "og:description", content: "Cadangan lengkap seluruh data Nempo.id dalam satu file JSON." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "robots", content: "noindex, nofollow" },

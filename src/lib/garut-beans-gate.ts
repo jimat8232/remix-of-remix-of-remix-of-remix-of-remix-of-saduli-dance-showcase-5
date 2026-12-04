@@ -31,7 +31,13 @@ export function halamanKataSandi(next: string, pesan = ""): string {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Kata sandi — Garut Beans</title>
+<title>Kata sandi — Garut Beans — Nempo.id</title>
+<meta name="description" content="Nempo.id — Akses terbatas Garut Beans.">
+<meta property="og:title" content="Kata sandi — Garut Beans — Nempo.id">
+<meta property="og:description" content="Nempo.id — Akses terbatas Garut Beans.">
+<meta property="og:site_name" content="Nempo.id">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <style>
   *{box-sizing:border-box}
   body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;

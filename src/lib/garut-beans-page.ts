@@ -1,8 +1,9 @@
 import { GARUT_BEANS_HTML } from "@/lib/garut-beans-shell";
 import { NAMA_KUKI, bacaKuki, halamanKataSandi, jalurAman } from "@/lib/garut-beans-gate";
 import { tambahPatchGarutBeans } from "@/lib/garut-beans-patch";
+import { seoBrandHtml } from "@/lib/seo-brand";
 
-const HALAMAN = tambahPatchGarutBeans(GARUT_BEANS_HTML);
+const HALAMAN = seoBrandHtml(tambahPatchGarutBeans(GARUT_BEANS_HTML));
 
 /**
  * Serves the Garut Beans sub-site page; its own router then shows the right screen for

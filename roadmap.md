@@ -46,3 +46,10 @@
 ## Branding Nempo.id
 - [x] Ganti nama merek di halaman, menu, proposal, dan informasi aplikasi
 - [x] Verifikasi tampilan serta tombol download
+
+## SEO Nempo.id
+- [x] Samakan identitas pencarian dan berbagi tautan di seluruh halaman
+- [x] Verifikasi judul serta metadata halaman
+
+## Tulisan beranda
+- [x] Ganti Fakta Menarik menjadi Kenal Lebih Dekat

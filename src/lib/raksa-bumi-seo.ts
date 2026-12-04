@@ -1,4 +1,5 @@
 // Identitas SEO dan pengenalan halaman mandiri Raksa Bumi Garut (aman untuk SSR dan browser).
+import { SEO_BRAND, seoBrandTitle, seoBrandDescription } from "@/lib/seo-brand";
 export const RAKSA_SITE_NAME = "Raksa Bumi Garut";
 export const RAKSA_THEME_COLOR = "#134a33";
 export const RAKSA_DEFAULT_KEYWORDS =
@@ -32,21 +33,22 @@ export type RaksaMetaInput = {
 
 /** Susun daftar meta head untuk seluruh halaman Raksa Bumi Garut. */
 export function metaRaksa({ title, description, keywords, noIndex }: RaksaMetaInput) {
-  const fullTitle = judulRaksa(title);
+  const fullTitle = seoBrandTitle(judulRaksa(title));
+  const fullDescription = seoBrandDescription(description);
   return [
     { title: fullTitle },
-    { name: "description", content: description },
-    { name: "keywords", content: keywords ?? RAKSA_DEFAULT_KEYWORDS },
-    { name: "author", content: RAKSA_SITE_NAME },
+    { name: "description", content: fullDescription },
+    { name: "keywords", content: `${SEO_BRAND}, ${keywords ?? RAKSA_DEFAULT_KEYWORDS}` },
+    { name: "author", content: SEO_BRAND },
     { name: "theme-color", content: RAKSA_THEME_COLOR },
-    { property: "og:site_name", content: RAKSA_SITE_NAME },
+    { property: "og:site_name", content: SEO_BRAND },
     { property: "og:locale", content: "id_ID" },
     { property: "og:type", content: "website" },
     { property: "og:title", content: fullTitle },
-    { property: "og:description", content: description },
+    { property: "og:description", content: fullDescription },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: fullTitle },
-    { name: "twitter:description", content: description },
+    { name: "twitter:description", content: fullDescription },
     ...(noIndex ? [{ name: "robots", content: "noindex, nofollow" }] : []),
   ];
 }

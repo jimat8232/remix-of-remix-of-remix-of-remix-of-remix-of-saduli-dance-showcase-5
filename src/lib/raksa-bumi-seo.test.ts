@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { RAKSA_SITE_NAME, RAKSA_THEME_COLOR, adalahHalamanRaksa, judulRaksa, metaRaksa } from "./raksa-bumi-seo";
+import { RAKSA_THEME_COLOR, adalahHalamanRaksa, judulRaksa, metaRaksa } from "./raksa-bumi-seo";
 
 describe("adalahHalamanRaksa", () => {
   it("mengenali beranda, subhalaman Raksa Bumi, dan Donasi Bibit", () => {
@@ -33,13 +33,12 @@ describe("judulRaksa dan metaRaksa", () => {
     const byName = (k: string) => meta.find((m) => "name" in m && m.name === k)?.content;
     const byProp = (k: string) => meta.find((m) => "property" in m && m.property === k)?.content;
 
-    expect(meta.find((m) => "title" in m)?.title).toBe("Donasi Bibit — Raksa Bumi Garut");
-    expect(byProp("og:site_name")).toBe(RAKSA_SITE_NAME);
-    expect(byName("author")).toBe(RAKSA_SITE_NAME);
+    expect(meta.find((m) => "title" in m)?.title).toBe("Donasi Bibit — Raksa Bumi Garut — Nempo.id");
+    expect(byProp("og:site_name")).toBe("Nempo.id");
+    expect(byName("author")).toBe("Nempo.id");
     expect(byName("theme-color")).toBe(RAKSA_THEME_COLOR);
-    expect(byProp("og:title")).toBe("Donasi Bibit — Raksa Bumi Garut");
-    expect(byName("twitter:title")).toBe("Donasi Bibit — Raksa Bumi Garut");
-    expect(JSON.stringify(meta).toLowerCase()).not.toContain("nempo");
+    expect(byProp("og:title")).toBe("Donasi Bibit — Raksa Bumi Garut — Nempo.id");
+    expect(byName("twitter:title")).toBe("Donasi Bibit — Raksa Bumi Garut — Nempo.id");
   });
 
   it("menambahkan noindex bila diminta", () => {

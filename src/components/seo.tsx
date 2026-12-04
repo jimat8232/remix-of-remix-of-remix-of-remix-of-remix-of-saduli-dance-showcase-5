@@ -1,10 +1,10 @@
 import { useEffect } from "react";
+import { SEO_BRAND, seoBrandTitle, seoBrandDescription, seoBrandCopy } from "@/lib/seo-brand";
 
 const SITE_NAME = "Nempo.id";
 const DEFAULT_OG_SITE_NAME = "Nempo.id";
 const DEFAULT_THEME_COLOR = "#0A4EBD";
 const BASE_URL = "https://nempo.id";
-const DEFAULT_OG_IMAGE = `${BASE_URL}/opengraph.jpg`;
 
 interface SEOProps {
   title?: string;
@@ -32,22 +32,17 @@ export function SEO({
   themeColor,
 }: SEOProps) {
   const isDefaultSite = siteName === SITE_NAME;
-  const fullTitle = title
-    ? title.toLowerCase().includes(siteName.toLowerCase())
-      ? title
-      : `${title} — ${siteName}`
-    : `${siteName} — Event, Wedding & Jasa Kreatif Garut`;
+  const fullTitle = seoBrandTitle(title ?? `${siteName} — Event, Wedding & Jasa Kreatif Garut`);
+  const fullDescription = seoBrandDescription(description);
   const resolvedOrigin = !isDefaultSite && typeof window !== "undefined" ? window.location.origin : BASE_URL;
   const canonical = `${resolvedOrigin}${path}`;
   const ogImage = image
     ? image.startsWith("http")
       ? image
       : `${resolvedOrigin}${image}`
-    : isDefaultSite
-      ? DEFAULT_OG_IMAGE
-      : undefined;
-  const resolvedSiteName = isDefaultSite ? DEFAULT_OG_SITE_NAME : siteName;
-  const resolvedAuthor = author ?? resolvedSiteName;
+    : undefined;
+  const resolvedSiteName = DEFAULT_OG_SITE_NAME;
+  const resolvedAuthor = author ? seoBrandCopy(author) : SEO_BRAND;
   const resolvedThemeColor = themeColor ?? (isDefaultSite ? DEFAULT_THEME_COLOR : undefined);
 
   useEffect(() => {
@@ -64,19 +59,19 @@ export function SEO({
     const remove = (attr: string, key: string) => {
       document.head.querySelector(`meta[${attr}="${key}"]`)?.remove();
     };
-    set("name", "description", description);
-    if (keywords) set("name", "keywords", keywords);
+    set("name", "description", fullDescription);
+    if (keywords) set("name", "keywords", `${SEO_BRAND}, ${seoBrandCopy(keywords)}`);
     set("name", "robots", noIndex ? "noindex, nofollow" : "index, follow");
     set("name", "author", resolvedAuthor);
     if (resolvedThemeColor) set("name", "theme-color", resolvedThemeColor);
     set("property", "og:site_name", resolvedSiteName);
     set("property", "og:title", fullTitle);
-    set("property", "og:description", description);
+    set("property", "og:description", fullDescription);
     set("property", "og:url", canonical);
     set("property", "og:type", type);
     set("name", "twitter:card", "summary_large_image");
     set("name", "twitter:title", fullTitle);
-    set("name", "twitter:description", description);
+    set("name", "twitter:description", fullDescription);
     if (ogImage) {
       set("property", "og:image", ogImage);
       set("name", "twitter:image", ogImage);
@@ -91,6 +86,6 @@ export function SEO({
       document.head.appendChild(link);
     }
     link.href = canonical;
-  }, [fullTitle, description, keywords, noIndex, canonical, type, ogImage, resolvedAuthor, resolvedSiteName, resolvedThemeColor]);
+  }, [fullTitle, fullDescription, keywords, noIndex, canonical, type, ogImage, resolvedAuthor, resolvedSiteName, resolvedThemeColor]);
   return null;
 }

@@ -6,17 +6,17 @@ const POSTER = "https://nempo.id/media/pasar-seni-garut/cover-hero.webp";
 export const Route = createFileRoute("/pasar-seni-garut-2026")({
   head: () => ({
     meta: [
-      { title: "Pasar Seni Garut 2026 — Segera | Nempo Organizer" },
+      { title: "Pasar Seni Garut 2026 — Segera | Nempo.id" },
       {
         name: "description",
         content:
-          "Pasar Seni Garut 2026 segera hadir: 30 dan 31 Desember 2026 di Garut, Jawa Barat. Detail acara diumumkan menyusul.",
+          "Nempo.id — Pasar Seni Garut 2026 segera hadir: 30 dan 31 Desember 2026 di Garut, Jawa Barat. Detail acara diumumkan menyusul.",
       },
-      { property: "og:title", content: "Pasar Seni Garut 2026 — 30–31 Desember 2026" },
+      { property: "og:title", content: "Pasar Seni Garut 2026 — 30–31 Desember 2026 — Nempo.id" },
       {
         property: "og:description",
         content:
-          "Coming soon di Garut, 30–31 Desember 2026. Hitung mundurnya sudah jalan, detail acara menyusul.",
+          "Nempo.id — Coming soon di Garut, 30–31 Desember 2026. Hitung mundurnya sudah jalan, detail acara menyusul.",
       },
       { property: "og:type", content: "website" },
       { property: "og:image", content: POSTER },
